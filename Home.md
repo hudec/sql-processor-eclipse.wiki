@@ -24,8 +24,8 @@ The latest version of the SQLEP can be also downloaded from
 * [[http://sql-processor.org/plugins/org.sqlproc.dsl.ui-1.5.0.jar]]
 
 ###More resources
-* the primary SQL Processor site can be found at [[http://sql-processor.org/]]
-* all the Tutorials and the Reference Guide can be found at [Tutorials](https://github.com/hudec/sql-processor/wiki/Tutorials)
+* The primary SQL Processor site can be found at [[http://sql-processor.org/]]
+* All the Tutorials and the Reference Guide can be found at [Tutorials](https://github.com/hudec/sql-processor/wiki/Tutorials)
 * Continuous integration at [[https://buildhive.cloudbees.com/job/hudec/job/sql-processor-eclipse/]]
 
 ## News
