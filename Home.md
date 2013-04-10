@@ -1,4 +1,4 @@
-## SQL Processor - Data Driven Queries / [[Tutorials]]
+## SQL Processor - Data Driven Queries / [Tutorials](https://github.com/hudec/sql-processor/wiki/Tutorials)
 
 The **SQL Processor (SQLP)** is an engine producing the ANSI SQL statements and providing their execution without the necessity to write Java plumbing code related to the ORM or JDBC API. The input to the SQL Processor is
 
@@ -24,5 +24,5 @@ The latest version of the SQLEP can be also downloaded from
 * [[http://sql-processor.org/plugins/org.sqlproc.dsl.ui-1.5.0.jar]]
 
 ###The primary SQL Processor site can be found at [[http://sql-processor.org/]]
-###All the Tutorials and the Reference Guide can be found at [[Tutorials]]
+###All the Tutorials and the Reference Guide can be found at [Tutorials](https://github.com/hudec/sql-processor/wiki/Tutorials)
 ###Continuous integration at [[https://buildhive.cloudbees.com/job/hudec/job/sql-processor-eclipse/]]
