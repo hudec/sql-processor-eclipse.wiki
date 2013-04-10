@@ -49,7 +49,5 @@ The SQLEP version 1.5.0 is ready and released. The main goals are
 
 More details can be found in the upcoming [SQLP 2.1.1 and SQLEP 1.5 Tutorial](https://github.com/hudec/sql-processor/wiki/Sqlp-2.1.1-and-sqlep-1.5-tutorial).
 
-<br>
-<br>
-The older news can be found at [Older News](https://github.com/hudec/sql-processor/wiki#news)
+### The older news can be found at [Older News](https://github.com/hudec/sql-processor/wiki#news)
  
