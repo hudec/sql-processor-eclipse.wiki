@@ -33,8 +33,8 @@ The latest version of the SQLEP can be also downloaded from
 ### April 10th, 2013
 
 The SQLP and SQLEP code and sites have been split 
- - SQLP [[https://github.com/hudec/sql-processor]]
- - SQLEP [[https://github.com/hudec/sql-processor-eclipse]]
+* SQLP [[https://github.com/hudec/sql-processor]]
+* SQLEP [[https://github.com/hudec/sql-processor-eclipse]]
 
 At the same time the SQLEP 1.5.0 is ready. The main goals are
 
@@ -45,3 +45,7 @@ At the same time the SQLEP 1.5.0 is ready. The main goals are
 * Archetypes updated, JDBC and Spring stack
 * Simple samples updated for all supported databases
 
+More details can be found in the upcoming [[SQLP 2.1.1 and SQLEP 1.5 Tutorial]].
+
+The older news can be found at [Older News](https://github.com/hudec/sql-processor/wiki)
+ 
