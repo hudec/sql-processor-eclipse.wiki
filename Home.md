@@ -12,7 +12,7 @@ Based on the inputs the final SQL query/statement is generated. The parameters a
 
 The **SQL Processor Eclipse Plugin (SQLEP)** enables smart edition of the SQL Processor (SQLP) artifacts, POJO and DAO modelling and SQLP artifacts generation based on DB model (including all META SQL statements, POJO and DAO Java code).
 
-###This site is primarily dedicated to the SQLEP. The SQLP can found at [[https://github.com/hudec/sql-processor/wiki]].
+**This site is primarily dedicated to the SQLEP. The SQLP can found at [[https://github.com/hudec/sql-processor/wiki]].**
 
 ###Available resources
 The SQL Processor Eclipse Plugin is available from the next P2 repos:
@@ -23,9 +23,10 @@ The latest version of the SQLEP can be also downloaded from
 * [[http://sql-processor.org/plugins/org.sqlproc.dsl-1.5.0.jar]]
 * [[http://sql-processor.org/plugins/org.sqlproc.dsl.ui-1.5.0.jar]]
 
-###The primary SQL Processor site can be found at [[http://sql-processor.org/]]
-###All the Tutorials and the Reference Guide can be found at [Tutorials](https://github.com/hudec/sql-processor/wiki/Tutorials)
-###Continuous integration at [[https://buildhive.cloudbees.com/job/hudec/job/sql-processor-eclipse/]]
+###More resources
+* the primary SQL Processor site can be found at [[http://sql-processor.org/]]
+* all the Tutorials and the Reference Guide can be found at [Tutorials](https://github.com/hudec/sql-processor/wiki/Tutorials)
+* Continuous integration at [[https://buildhive.cloudbees.com/job/hudec/job/sql-processor-eclipse/]]
 
 ## News
 
