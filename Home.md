@@ -26,3 +26,21 @@ The latest version of the SQLEP can be also downloaded from
 ###The primary SQL Processor site can be found at [[http://sql-processor.org/]]
 ###All the Tutorials and the Reference Guide can be found at [Tutorials](https://github.com/hudec/sql-processor/wiki/Tutorials)
 ###Continuous integration at [[https://buildhive.cloudbees.com/job/hudec/job/sql-processor-eclipse/]]
+
+## News
+
+### April 10th, 2013
+
+The SQLP and SQLEP code and sites have been split 
+ - SQLP [[https://github.com/hudec/sql-processor]]
+ - SQLEP [[https://github.com/hudec/sql-processor-eclipse]]
+
+At the same time the SQLEP 1.5.0 is ready. The main goals are
+
+* the pojogen generates POJOs based on DB procedures and functions
+* the metagen generates META SQL statements based on DB procedures and functions
+* the daogen generates DAOs based on DB procedures and functions
+* supported databases: Oracle, HSQLDB, MySQL, PostgreSQL, Informix, DB2
+* Archetypes updated, JDBC and Spring stack
+* Simple samples updated for all supported databases
+
