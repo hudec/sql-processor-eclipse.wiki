@@ -45,7 +45,7 @@ At the same time the SQLEP 1.5.0 is ready. The main goals are
 * Archetypes updated, JDBC and Spring stack
 * Simple samples updated for all supported databases
 
-More details can be found in the upcoming [[SQLP 2.1.1 and SQLEP 1.5 Tutorial]].
+More details can be found in the upcoming [SQLP 2.1.1 and SQLEP 1.5 Tutorial](https://github.com/hudec/sql-processor/wiki/Sqlp-2.1.1-and-sqlep-1.5-tutorial).
 
 The older news can be found at [Older News](https://github.com/hudec/sql-processor/wiki)
  
