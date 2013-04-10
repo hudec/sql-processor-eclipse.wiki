@@ -36,7 +36,9 @@ The SQLP and SQLEP code and sites have been split
 * SQLP [[https://github.com/hudec/sql-processor]]
 * SQLEP [[https://github.com/hudec/sql-processor-eclipse]]
 
-At the same time the SQLEP 1.5.0 is ready. The main goals are
+### April 9th, 2013 - Version 1.5.0
+
+The SQLEP version 1.5.0 is ready and released. The main goals are
 
 * the pojogen generates POJOs based on DB procedures and functions
 * the metagen generates META SQL statements based on DB procedures and functions
@@ -47,5 +49,7 @@ At the same time the SQLEP 1.5.0 is ready. The main goals are
 
 More details can be found in the upcoming [SQLP 2.1.1 and SQLEP 1.5 Tutorial](https://github.com/hudec/sql-processor/wiki/Sqlp-2.1.1-and-sqlep-1.5-tutorial).
 
-The older news can be found at [Older News](https://github.com/hudec/sql-processor/wiki)
+<br>
+<br>
+The older news can be found at [Older News](https://github.com/hudec/sql-processor/wiki#news)
  
