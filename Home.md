@@ -30,6 +30,19 @@ The latest version of the SQLEP can be also downloaded from
 
 ## News
 
+### May 2nd, 2013 - new SQLEP snapshot
+
+The SQLEP 1.6.0 snapshots is ready. The main goal
+
+* extended POJO grammar for enums
+* generate enums from database column constrains. Right now just for HSQLDB. It can be seen at [[https://github.com/hudec/sql-processor/blob/master/simple-samples/simple-hsqldb/src/main/resources/pojo.qry]]
+
+The SQLEP can be downloaded directly from 
+
+* [[http://sql-processor.org/plugins/org.sqlproc.dsl-1.6.0-SNAPSHOT.jar]]
+* [[http://sql-processor.org/plugins/org.sqlproc.dsl.ui-1.6.0-SNAPSHOT.jar]]
+
+
 ### April 13th, 2013
 
 The new tutorial [SQLP 2.1.1 and SQLEP 1.5 Tutorial](https://github.com/hudec/sql-processor/wiki/Sqlp-2.1.1-and-sqlep-1.5-tutorial) is ready.
