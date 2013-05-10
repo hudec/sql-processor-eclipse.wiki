@@ -20,8 +20,8 @@ The SQL Processor Eclipse Plugin is available from the next P2 repos:
 * [[http://sql-processor.org/plugins/releases/]]
 
 The latest version of the SQLEP can be also downloaded from 
-* [[http://sql-processor.org/plugins/org.sqlproc.dsl-1.5.0.jar]]
-* [[http://sql-processor.org/plugins/org.sqlproc.dsl.ui-1.5.0.jar]]
+* [[http://sql-processor.org/plugins/org.sqlproc.dsl-1.6.0.jar]]
+* [[http://sql-processor.org/plugins/org.sqlproc.dsl.ui-1.6.0.jar]]
 
 ###More resources
 * The primary SQL Processor site can be found at [[http://sql-processor.org/]]
@@ -37,11 +37,6 @@ The SQLEP version 1.6.0 is ready and released. The main goals are
 * extended POJO grammar for enums
 * generate enums from database column constrains. It can be seen at [[https://github.com/hudec/sql-processor/blob/master/simple-samples/simple-hsqldb/src/main/resources/pojo.qry]]
 * extended POJO grammar for annotations (an experimental feature). It can be seen at [[https://github.com/hudec/sql-processor/blob/master/sql-samples/catalog-jpa/business/src/main/resources/pojo.qry]] 
-
-The SQLEP can be downloaded directly from
-
-* [[http://sql-processor.org/plugins/org.sqlproc.dsl-1.6.0.jar]]
-* [[http://sql-processor.org/plugins/org.sqlproc.dsl.ui-1.6.0.jar]]
 
 More details can be found in the upcoming [SQLP 2.2.0 and SQLEP 1.6 Tutorial](https://github.com/hudec/sql-processor/wiki/Sqlp-2.2.0-and-sqlep-1.6-tutorial).
 
