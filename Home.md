@@ -38,7 +38,7 @@ The SQLEP version 1.6.0 is ready and released. The main goals are
 * generate enums from database column constrains. It can be seen at [[https://github.com/hudec/sql-processor/blob/master/simple-samples/simple-hsqldb/src/main/resources/pojo.qry]]
 * extended POJO grammar for annotations (an experimental feature). It can be seen at [[https://github.com/hudec/sql-processor/blob/master/sql-samples/catalog-jpa/business/src/main/resources/pojo.qry]] 
 
-The SQLEP can be downloaded directly from -SNAPSHOT
+The SQLEP can be downloaded directly from
 
 * [[http://sql-processor.org/plugins/org.sqlproc.dsl-1.6.0.jar]]
 * [[http://sql-processor.org/plugins/org.sqlproc.dsl.ui-1.6.0.jar]]
