@@ -30,7 +30,7 @@ The latest version of the SQLEP can be also downloaded from
 
 ## News
 
-### May 10th, 2013 -  - Version 1.6.0
+### May 10th, 2013 - Version 1.6.0
 
 The SQLEP version 1.6.0 is ready and released. The main goals are
 
