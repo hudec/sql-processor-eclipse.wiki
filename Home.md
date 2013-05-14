@@ -32,7 +32,7 @@ The latest version of the SQLEP can be also downloaded from
 
 ### May 14th, 2013
 
-The new tutorial [[SQLP 2.2.0 and SQLEP 1.6 Tutorial]] is ready.
+The new tutorial [SQLP 2.2.0 and SQLEP 1.6 Tutorial](https://github.com/hudec/sql-processor/wiki/Sqlp-2.2.0-and-sqlep-1.6-tutorial) is ready.
 
 ### May 10th, 2013 - Version 1.6.0
 
