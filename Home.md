@@ -32,7 +32,7 @@ The latest version of the SQLEP can be also downloaded from
 
 ### May 18th, 2013 - new SQLEP snapshot
 
-The SQLEP 1.7.0 snapshots is ready. It can be downloaded directly from 
+The SQLEP 1.7.0 snapshot is ready. It can be downloaded directly from 
 
 * [[http://sql-processor.org/plugins/org.sqlproc.dsl-1.7.0-SNAPSHOT.jar]]
 * [[http://sql-processor.org/plugins/org.sqlproc.dsl.ui-1.7.0-SNAPSHOT.jar]]
