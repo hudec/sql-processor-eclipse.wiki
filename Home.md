@@ -30,7 +30,7 @@ The latest version of the SQLEP can be also downloaded from
 
 ## News
 
-### May 18th, 2013 - new SQLEP snapshot
+### May 26th, 2013 - new SQLEP snapshot (Updated)
 
 The SQLEP 1.7.0 snapshot is ready. It can be downloaded directly from 
 
