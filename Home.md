@@ -20,8 +20,8 @@ The SQL Processor Eclipse Plugin is available from the next P2 repos:
 * [[http://sql-processor.org/plugins/releases/]]
 
 The latest version of the SQLEP can be also downloaded from 
-* [[http://sql-processor.org/plugins/org.sqlproc.dsl-1.6.0.jar]]
-* [[http://sql-processor.org/plugins/org.sqlproc.dsl.ui-1.6.0.jar]]
+* [[http://sql-processor.org/plugins/org.sqlproc.dsl-1.7.0.jar]]
+* [[http://sql-processor.org/plugins/org.sqlproc.dsl.ui-1.7.0.jar]]
 
 ###More resources
 * The primary SQL Processor site can be found at [[http://sql-processor.org/]]
@@ -30,14 +30,9 @@ The latest version of the SQLEP can be also downloaded from
 
 ## News
 
-### May 26th, 2013 - new SQLEP snapshot (Updated)
+### May 31th, 2013 - Version 1.7.0
 
-The SQLEP 1.7.0 snapshot is ready. It can be downloaded directly from 
-
-* [[http://sql-processor.org/plugins/org.sqlproc.dsl-1.7.0-SNAPSHOT.jar]]
-* [[http://sql-processor.org/plugins/org.sqlproc.dsl.ui-1.7.0-SNAPSHOT.jar]]
-
-More details can be found in the upcoming [SQLP 2.2.1 and SQLEP 1.7 Tutorial](https://github.com/hudec/sql-processor/wiki/SQLP-2.2.1-and-SQLEP-1.7-Tutorial).
+The SQLEP version 1.7.0 is ready and released. More details can be found in the upcoming [SQLP 2.2.1 and SQLEP 1.7 Tutorial](https://github.com/hudec/sql-processor/wiki/SQLP-2.2.1-and-SQLEP-1.7-Tutorial).
 
 ### May 14th, 2013
 
