@@ -30,6 +30,10 @@ The latest version of the SQLEP can be also downloaded from
 
 ## News
 
+### June 3rd, 2013
+
+The new tutorial [SQLP 2.2.1 and SQLEP 1.7 Tutorial](https://github.com/hudec/sql-processor/wiki/SQLP-2.2.1-and-SQLEP-1.7-Tutorial) is ready.
+
 ### May 31th, 2013 - Version 1.7.0
 
 The SQLEP version 1.7.0 is ready and released. More details can be found in the upcoming [SQLP 2.2.1 and SQLEP 1.7 Tutorial](https://github.com/hudec/sql-processor/wiki/SQLP-2.2.1-and-SQLEP-1.7-Tutorial).
