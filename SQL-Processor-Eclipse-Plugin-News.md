@@ -1,0 +1,59 @@
+
+## News
+
+### June 10th, 2013 - Version 1.7.1 Snapshot
+
+The SQLEP 1.7.1 snapshots is ready. The SQLEP can be downloaded directly from
+
+* [[http://sql-processor.org/plugins/org.sqlproc.dsl-1.7.1-SNAPSHOT.jar]]
+* [[http://sql-processor.org/plugins/org.sqlproc.dsl.ui-1.7.1-SNAPSHOT.jar]]
+
+More details can be found in the upcoming [SQLP 2.2.2 and SQLEP 1.7.1 Tutorial](https://github.com/hudec/sql-processor/wiki/SQLP-2.2.2-and-SQLEP-1.7.1-Tutorial).
+
+### June 3rd, 2013
+
+The new tutorial [SQLP 2.2.1 and SQLEP 1.7 Tutorial](https://github.com/hudec/sql-processor/wiki/SQLP-2.2.1-and-SQLEP-1.7-Tutorial) is ready.
+
+### May 31th, 2013 - Version 1.7.0
+
+The SQLEP version 1.7.0 is ready and released. More details can be found in the upcoming [SQLP 2.2.1 and SQLEP 1.7 Tutorial](https://github.com/hudec/sql-processor/wiki/SQLP-2.2.1-and-SQLEP-1.7-Tutorial).
+
+### May 14th, 2013
+
+The new tutorial [SQLP 2.2.0 and SQLEP 1.6 Tutorial](https://github.com/hudec/sql-processor/wiki/Sqlp-2.2.0-and-sqlep-1.6-tutorial) is ready.
+
+### May 10th, 2013 - Version 1.6.0
+
+The SQLEP version 1.6.0 is ready and released. The main goals are
+
+* extended POJO grammar for enums
+* generate enums from database column constrains. It can be seen at [[https://github.com/hudec/sql-processor/blob/master/simple-samples/simple-hsqldb/src/main/resources/pojo.qry]]
+* extended POJO grammar for annotations (an experimental feature). It can be seen at [[https://github.com/hudec/sql-processor/blob/master/sql-samples/catalog-jpa/business/src/main/resources/pojo.qry]] 
+
+More details can be found in the upcoming [SQLP 2.2.0 and SQLEP 1.6 Tutorial](https://github.com/hudec/sql-processor/wiki/Sqlp-2.2.0-and-sqlep-1.6-tutorial).
+
+### April 13th, 2013
+
+The new tutorial [SQLP 2.1.1 and SQLEP 1.5 Tutorial](https://github.com/hudec/sql-processor/wiki/Sqlp-2.1.1-and-sqlep-1.5-tutorial) is ready.
+
+### April 10th, 2013
+
+The SQLP and SQLEP code and sites have been split 
+* SQLP [[https://github.com/hudec/sql-processor]]
+* SQLEP [[https://github.com/hudec/sql-processor-eclipse]]
+
+### April 9th, 2013 - Version 1.5.0
+
+The SQLEP version 1.5.0 is ready and released. The main goals are
+
+* the pojogen generates POJOs based on DB procedures and functions
+* the metagen generates META SQL statements based on DB procedures and functions
+* the daogen generates DAOs based on DB procedures and functions
+* supported databases: Oracle, HSQLDB, MySQL, PostgreSQL, Informix, DB2
+* Archetypes updated, JDBC and Spring stack
+* Simple samples updated for all supported databases
+
+More details can be found in the upcoming [SQLP 2.1.1 and SQLEP 1.5 Tutorial](https://github.com/hudec/sql-processor/wiki/Sqlp-2.1.1-and-sqlep-1.5-tutorial).
+
+### The older news can be found at [Older News](https://github.com/hudec/sql-processor/wiki#news)
+ 
