@@ -34,8 +34,8 @@ The latest version of the SQLEP can be also downloaded from
 
 The SQLEP 1.7.1 snapshots is ready. The SQLEP can be downloaded directly from
 
-    http://sql-processor.org/plugins/org.sqlproc.dsl-1.7.1-SNAPSHOT.jar
-    http://sql-processor.org/plugins/org.sqlproc.dsl.ui-1.7.1-SNAPSHOT.jar
+* [[http://sql-processor.org/plugins/org.sqlproc.dsl-1.7.1-SNAPSHOT.jar]]
+* [[http://sql-processor.org/plugins/org.sqlproc.dsl.ui-1.7.1-SNAPSHOT.jar]]
 
 More details can be found in the upcoming [SQLP 2.2.2 and SQLEP 1.7.1 Tutorial](https://github.com/hudec/sql-processor/wiki/SQLP-2.2.2-and-SQLEP-1.7.1-Tutorial).
 
