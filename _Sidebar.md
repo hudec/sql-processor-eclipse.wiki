@@ -33,7 +33,6 @@
     - [Stacks Tutorial](https://github.com/hudec/sql-processor/wiki/Stacks-Tutorial)
     - [Using the API](https://github.com/hudec/sql-processor/wiki/Using-the-API)
     - [Perform a new release](https://github.com/hudec/sql-processor/wiki/Perform-a-new-release)
-    - [SQLP 1.9.x Changes Tutorial](https://github.com/hudec/sql-processor/wiki/SQLP-1.9.x-Changes-Tutorial)
     - [SQLP archetypes](https://github.com/hudec/sql-processor/wiki/SQLP-archetypes)
 - The Eclipse Plugin (SQLEP) Tutorials
     - [SQLEP 1.1.x Basic Tutorial](https://github.com/hudec/sql-processor/wiki/SQLEP-1.1.x-Basic-Tutorial)
@@ -50,4 +49,4 @@
     - [SQLP 2.2.0 and SQLEP 1.6 Tut.](https://github.com/hudec/sql-processor/wiki/SQLP-2.2.0-and-SQLEP-1.6-Tutorial)
     - [SQLP 2.2.1 and SQLEP 1.7 Tut.](https://github.com/hudec/sql-processor/wiki/SQLP-2.2.1-and-SQLEP-1.7-Tutorial)
     - [SQLP 2.2.2 and SQLEP 1.7.1 Tut.](https://github.com/hudec/sql-processor/wiki/SQLP-2.2.2-and-SQLEP-1.7.1-Tutorial)
-
+- [Tutorials archive](https://github.com/hudec/sql-processor/wiki/Tutorials-archive)
