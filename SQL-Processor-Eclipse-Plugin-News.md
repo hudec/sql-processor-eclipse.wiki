@@ -1,5 +1,8 @@
-
 ## News
+
+### June 24th, 2013 - Version 1.7.1
+
+The SQLEP version 1.7.1 is ready and released. More details can be found in the upcoming [SQLP 2.2.2 and SQLEP 1.7.1 Tutorial](https://github.com/hudec/sql-processor/wiki/SQLP-2.2.2-and-SQLEP-1.7.1-Tutorial).
 
 ### June 10th, 2013 - Version 1.7.1 Snapshot
 
