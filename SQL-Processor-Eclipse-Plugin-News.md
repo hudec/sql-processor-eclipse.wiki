@@ -1,12 +1,19 @@
 ## News
 
+### July 31th, 2013 - Version 1.7.3 Snapshot
+
+The SQLEP 1.7.3 snapshot is ready. The SQLEP can be downloaded directly from
+
+* [[http://sql-processor.org/plugins/org.sqlproc.dsl-1.7.3-SNAPSHOT.jar]]
+* [[http://sql-processor.org/plugins/org.sqlproc.dsl.ui-1.7.3-SNAPSHOT.jar]]
+
 ### July 13th, 2013 - Version 1.7.2
 
 The SQLEP version 1.7.2 is ready and released. More details can be found in the upcoming [SQLEP 1.7.2 Tutorial](https://github.com/hudec/sql-processor/wiki/SQLEP-1.7.2-Tutorial).
 
 ### June 28th, 2013 - Version 1.7.2 Snapshot
 
-The SQLEP 1.7.2 snapshots is ready. The SQLEP can be downloaded directly from
+The SQLEP 1.7.2 snapshot is ready. The SQLEP can be downloaded directly from
 
 * [[http://sql-processor.org/plugins/org.sqlproc.dsl-1.7.2-SNAPSHOT.jar]]
 * [[http://sql-processor.org/plugins/org.sqlproc.dsl.ui-1.7.2-SNAPSHOT.jar]]
@@ -17,7 +24,7 @@ The SQLEP version 1.7.1 is ready and released. More details can be found in the 
 
 ### June 10th, 2013 - Version 1.7.1 Snapshot
 
-The SQLEP 1.7.1 snapshots is ready. The SQLEP can be downloaded directly from
+The SQLEP 1.7.1 snapshot is ready. The SQLEP can be downloaded directly from
 
 * [[http://sql-processor.org/plugins/org.sqlproc.dsl-1.7.1-SNAPSHOT.jar]]
 * [[http://sql-processor.org/plugins/org.sqlproc.dsl.ui-1.7.1-SNAPSHOT.jar]]
