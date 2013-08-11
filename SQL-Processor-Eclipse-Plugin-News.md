@@ -1,6 +1,6 @@
 ## News
 
-### July 31th, 2013 - Version 1.7.3 Snapshot
+### August 11th, 2013 - Version 1.7.3 Snapshot
 
 The SQLEP 1.7.3 snapshot is ready. The SQLEP can be downloaded directly from
 
