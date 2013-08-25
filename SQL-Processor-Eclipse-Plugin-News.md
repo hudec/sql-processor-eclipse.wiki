@@ -1,5 +1,9 @@
 ## News
 
+### August 25th, 2013
+
+The new tutorial [SQLEP 1.7.3 Tutorial](https://github.com/hudec/sql-processor/wiki/SQLEP-1.7.3-Tutorial) is ready.
+
 ### August 13th, 2013 - Version 1.7.3
 
 The SQLEP version 1.7.3 is ready and released. More details can be found in the upcoming [SQLEP 1.7.3 Tutorial](https://github.com/hudec/sql-processor/wiki/SQLEP-1.7.3-Tutorial).
