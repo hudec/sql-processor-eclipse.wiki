@@ -1,5 +1,14 @@
 ## News
 
+### October 11th, 2013 - Snapshot 1.7.4
+
+The SQLEP snapshot 1.7.4 is ready and released. Some bugs fixes related to the Informix db are provided.
+
+ The SQLEP can be downloaded directly from
+
+* [[http://sql-processor.org/plugins/org.sqlproc.dsl-1.7.4-SNAPSHOT.jar]]
+* [[http://sql-processor.org/plugins/org.sqlproc.dsl.ui-1.7.4-SNAPSHOT.jar]]
+
 ### August 25th, 2013
 
 The new tutorial [SQLEP 1.7.3 Tutorial](https://github.com/hudec/sql-processor/wiki/SQLEP-1.7.3-Tutorial) is ready.
@@ -10,8 +19,8 @@ The SQLEP version 1.7.3 is ready and released. More details can be found in the 
 
  The SQLEP can be downloaded directly from
 
-* [[http://sql-processor.org/plugins/org.sqlproc.dsl-1.7.3-SNAPSHOT.jar]]
-* [[http://sql-processor.org/plugins/org.sqlproc.dsl.ui-1.7.3-SNAPSHOT.jar]]
+* [[http://sql-processor.org/plugins/org.sqlproc.dsl-1.7.3.jar]]
+* [[http://sql-processor.org/plugins/org.sqlproc.dsl.ui-1.7.3.jar]]
 
 or from P2 repository.
 
