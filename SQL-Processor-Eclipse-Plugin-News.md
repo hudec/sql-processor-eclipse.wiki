@@ -1,6 +1,6 @@
 ## News
 
-### October 11th, 2013 - Snapshot 1.7.4
+### October 14th, 2013 - Snapshot 1.7.4
 
 The SQLEP snapshot 1.7.4 is ready and released. Some bugs fixes related to the Informix db are provided.
 
