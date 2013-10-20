@@ -1,8 +1,8 @@
 ## News
 
-### October 14th, 2013 - Snapshot 1.7.4
+### October 20th, 2013 - Version 1.7.4
 
-The SQLEP snapshot 1.7.5 is ready and released. Some bugs fixes related to the Informix db are provided. Also new control directives, DAO and POJO grammar enhancement are provided. More details can be found in the upcoming [SQLEP 1.7.4 Tutorial](https://github.com/hudec/sql-processor/wiki/SQLEP-1.7.4-Tutorial).
+The SQLEP 1.7.4 is ready and released. Some bugs fixes related to the Informix db are provided. Also new control directives, DAO and POJO grammar enhancement are provided. More details can be found in the upcoming [SQLEP 1.7.4 Tutorial](https://github.com/hudec/sql-processor/wiki/SQLEP-1.7.4-Tutorial).
 
  The SQLEP can be downloaded directly from
 
