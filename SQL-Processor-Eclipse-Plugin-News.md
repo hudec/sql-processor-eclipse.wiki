@@ -6,8 +6,8 @@ The SQLEP 1.7.4 is ready and released. Some bugs fixes related to the Informix d
 
  The SQLEP can be downloaded directly from
 
-* [[http://sql-processor.org/plugins/org.sqlproc.dsl-1.7.4-SNAPSHOT.jar]]
-* [[http://sql-processor.org/plugins/org.sqlproc.dsl.ui-1.7.4-SNAPSHOT.jar]]
+* [[http://sql-processor.org/plugins/org.sqlproc.dsl-1.7.4.jar]]
+* [[http://sql-processor.org/plugins/org.sqlproc.dsl.ui-1.7.4.jar]]
 
 ### August 25th, 2013
 
