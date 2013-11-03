@@ -1,6 +1,6 @@
 ## News
 
-### November 2nd, 2013 - Version 1.7.5 Snapshot
+### November 3rd, 2013 - Version 1.7.5 Snapshot
 
 The SQLEP 1.7.5 Snapshot is ready and released. More details can be found in the upcoming [SQLEP 1.7.5 Tutorial](https://github.com/hudec/sql-processor/wiki/SQLEP-1.7.5-Tutorial).
 
