@@ -1,6 +1,6 @@
 ## News
 
-### November 9th, 2013 - Version 1.7.6 Snapshot
+### November 10th, 2013 - Version 1.7.6 Snapshot
 
 The SQLEP 1.7.6 Snapshot is ready. Some bugs fixes are provided. For more info please see the issues related to this version
 
