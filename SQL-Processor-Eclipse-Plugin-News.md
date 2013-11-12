@@ -2,7 +2,7 @@
 
 ### November 10th, 2013 - Version 1.7.6
 
-The SQLEP 1.7.6 is ready and released. Some bugs fixes are provided. For more info please see the issues related to this version
+The SQLEP 1.7.6 is ready and released. Some bugs fixes are provided.  More details can be found in the upcoming [SQLEP 1.7.6 Tutorial](https://github.com/hudec/sql-processor/wiki/SQLEP-1.7.6-Tutorial).
 
  The SQLEP can be downloaded directly from
 
