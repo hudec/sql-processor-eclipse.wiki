@@ -1,13 +1,13 @@
 ## News
 
-### November 10th, 2013 - Version 1.7.6 Snapshot
+### November 10th, 2013 - Version 1.7.6
 
-The SQLEP 1.7.6 Snapshot is ready. Some bugs fixes are provided. For more info please see the issues related to this version
+The SQLEP 1.7.6 is ready and released. Some bugs fixes are provided. For more info please see the issues related to this version
 
  The SQLEP can be downloaded directly from
 
-* [[http://sql-processor.org/plugins/org.sqlproc.dsl-1.7.6-SNAPSHOT.jar]]
-* [[http://sql-processor.org/plugins/org.sqlproc.dsl.ui-1.7.6-SNAPSHOT.jar]]
+* [[http://sql-processor.org/plugins/org.sqlproc.dsl-1.7.6.jar]]
+* [[http://sql-processor.org/plugins/org.sqlproc.dsl.ui-1.7.6.jar]]
 
 ### November 3rd, 2013 - Version 1.7.5
 
