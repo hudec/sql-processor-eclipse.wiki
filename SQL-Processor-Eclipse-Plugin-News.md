@@ -1,5 +1,14 @@
 ## News
 
+### November 12th, 2013 - Version 1.7.7
+
+The SQLEP 1.7.7 is ready and released. Some bugs fixes are provided.  More details can be found in the upcoming [SQLEP 1.7.7 Tutorial](https://github.com/hudec/sql-processor/wiki/SQLEP-1.7.7-Tutorial).
+
+ The SQLEP can be downloaded directly from
+
+* [[http://sql-processor.org/plugins/org.sqlproc.dsl-1.7.7.jar]]
+* [[http://sql-processor.org/plugins/org.sqlproc.dsl.ui-1.7.7.jar]]
+
 ### November 12th, 2013 - Version 1.7.6
 
 The SQLEP 1.7.6 is ready and released. Some bugs fixes are provided.  More details can be found in the upcoming [SQLEP 1.7.6 Tutorial](https://github.com/hudec/sql-processor/wiki/SQLEP-1.7.6-Tutorial).
