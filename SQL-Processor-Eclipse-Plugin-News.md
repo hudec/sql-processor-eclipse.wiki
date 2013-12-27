@@ -9,8 +9,8 @@ The SQLEP 1.7.8 is ready and released. Some bugs fixes are provided.  More detai
 
  The SQLEP can be downloaded directly from
 
-* [[http://sql-processor.org/plugins/org.sqlproc.dsl-1.7.7.jar]]
-* [[http://sql-processor.org/plugins/org.sqlproc.dsl.ui-1.7.7.jar]]
+* [[http://sql-processor.org/plugins/org.sqlproc.dsl-1.7.8.jar]]
+* [[http://sql-processor.org/plugins/org.sqlproc.dsl.ui-1.7.8.jar]]
 
 
 ### November 30th, 2013 - Version 1.7.7
