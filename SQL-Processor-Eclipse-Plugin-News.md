@@ -1,6 +1,6 @@
 ## News
 
-### December 27th, 2013 - Version 1.7.8
+### December 27th, 2013
 The tutorial [SQLP 2.2.6 and SQLEP 1.7.8 Tutorial](https://github.com/hudec/sql-processor/wiki/SQLP-2.2.6-and-SQLEP-1.7.8-Tutorial) is ready.
 
 ### December 10th, 2013 - Version 1.7.8
