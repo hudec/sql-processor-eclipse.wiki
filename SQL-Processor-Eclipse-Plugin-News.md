@@ -1,5 +1,7 @@
 ## News
 
+### April 17th, 2014 - Version 1.7.9 Snapshot updated
+
 ### January 15th, 2014 - Version 1.7.9 Snapshot
 
 The SQLEP 1.7.9 Snapshot is ready and released. Some bugs fixes are provided.
