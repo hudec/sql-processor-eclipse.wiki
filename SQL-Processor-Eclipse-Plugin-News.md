@@ -1,6 +1,6 @@
 ## News
 
-### April 17th, 2014 - Version 1.7.9 Snapshot updated
+### April 18th, 2014 - Version 1.7.9 Snapshot updated
 
 ### January 15th, 2014 - Version 1.7.9 Snapshot
 
