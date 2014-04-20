@@ -1,6 +1,13 @@
 ## News
 
-### April 18th, 2014 - Version 1.7.9 Snapshot updated
+### April 19th, 2014 - Version 1.7.9
+
+The SQLEP 1.7.9 is ready and released. Some bugs fixes are provided. For more info please see issues related to this release. **This is the last release for STS 3.2.0.**
+
+ The SQLEP can be downloaded directly from
+
+* [[http://sql-processor.org/plugins/org.sqlproc.dsl-1.7.9.jar]]
+* [[http://sql-processor.org/plugins/org.sqlproc.dsl.ui-1.7.9.jar]]
 
 ### January 15th, 2014 - Version 1.7.9 Snapshot
 
