@@ -6,8 +6,8 @@ The SQLEP 1.8.0 is ready and released. **For this release the new STS 3.5.0 and 
 
  The SQLEP can be downloaded directly from
 
-* [[http://sql-processor.org/plugins/org.sqlproc.dsl-1.8.0.jar]]
-* [[http://sql-processor.org/plugins/org.sqlproc.dsl.ui-1.8.0.jar]]
+* [[http://sql-processor.org/plugins/org.sqlproc.dsl-1.8.0-SNAPSHOT.jar]]
+* [[http://sql-processor.org/plugins/org.sqlproc.dsl.ui-1.8.0-SNAPSHOT.jar]]
 
 ### April 19th, 2014 - Version 1.7.9
 
