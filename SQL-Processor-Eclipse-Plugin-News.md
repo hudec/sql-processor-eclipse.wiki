@@ -1,5 +1,14 @@
 ## News
 
+### April 21th, 2014 - Version 1.8.0 Snapshot
+
+The SQLEP 1.8.0 is ready and released. **For this release the new STS 3.5.0 and Java 7 are required.** For more info please see [IDE Setup and Coding Standards](https://github.com/hudec/sql-processor/wiki/IDE Setup and Coding Standards)
+
+ The SQLEP can be downloaded directly from
+
+* [[http://sql-processor.org/plugins/org.sqlproc.dsl-1.8.0.jar]]
+* [[http://sql-processor.org/plugins/org.sqlproc.dsl.ui-1.8.0.jar]]
+
 ### April 19th, 2014 - Version 1.7.9
 
 The SQLEP 1.7.9 is ready and released. Some bugs fixes are provided. For more info please see issues related to this release. **This is the last release for STS 3.2.0.**
