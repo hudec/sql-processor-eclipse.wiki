@@ -11,7 +11,7 @@ The SQLEP 1.8.0 is ready and released. **For this release the new STS 3.5.0 and 
 
 ### April 19th, 2014 - Version 1.7.9
 
-The SQLEP 1.7.9 is ready and released. Some bugs fixes are provided. For more info please see issues related to this release. **This is the last release for STS 3.2.0.**
+The SQLEP 1.7.9 is ready and released. Some bugs fixes are provided. For more info please see issues related to this release. **This is the last release for STS 3.2.0.** Only the minor bugs were fixed in this release.
 
  The SQLEP can be downloaded directly from
 
