@@ -1,5 +1,15 @@
 ## News
 
+### May 10th, 2014 - Version 1.8.0 Snapshot updated
+
+The main goals are
+
+* database MSSQL reverse engineering is fully supported
+* a new simple sample based on MSSQL can be found at [simple-mssql](https://github.com/hudec/sql-processor/tree/master/simple-samples/simple-mssql)
+* ID generators can be generated instead of sequences or identities
+
+More info can be found in the upcoming [SQLP 2.3.0 and SQLEP 1.8.0 Tutorial](https://github.com/hudec/sql-processor/wiki/SQLP-2.3.0-and-SQLEP-1.8.0-Tutorial).  
+
 ### April 21th, 2014 - Version 1.8.0 Snapshot
 
 The SQLEP 1.8.0 is ready and released. **For this release the new STS 3.5.0 and Java 7 are required.** For more info please see [IDE Setup and Coding Standards](https://github.com/hudec/sql-processor/wiki/IDE Setup and Coding Standards)
