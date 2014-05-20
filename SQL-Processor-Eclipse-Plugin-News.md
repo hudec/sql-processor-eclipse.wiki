@@ -1,5 +1,11 @@
 ## News
 
+### May 20th, 2014 - Version 1.8.0
+
+The SQLEP 1.8.0 is ready and released. **For this release the new STS 3.5.0 and Java 7 are required.** This version is devoted to SQLP 2.3.0. The main new feature is ID generators support.
+
+More info can be found in the [SQLP 2.3.0 and SQLEP 1.8.0 Tutorial](https://github.com/hudec/sql-processor/wiki/SQLP-2.3.0-and-SQLEP-1.8.0-Tutorial).  
+
 ### May 10th, 2014 - Version 1.8.0 Snapshot updated
 
 The main goals are
