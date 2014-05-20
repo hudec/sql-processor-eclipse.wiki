@@ -6,6 +6,11 @@ The SQLEP 1.8.0 is ready and released. **For this release the new STS 3.5.0 and 
 
 More info can be found in the [SQLP 2.3.0 and SQLEP 1.8.0 Tutorial](https://github.com/hudec/sql-processor/wiki/SQLP-2.3.0-and-SQLEP-1.8.0-Tutorial).  
 
+As obvious SQLEP can be taken from M2 repository or it can be downloaded directly from
+
+* [[http://sql-processor.org/plugins/org.sqlproc.dsl-1.8.0.jar]]
+* [[http://sql-processor.org/plugins/org.sqlproc.dsl.ui-1.8.0.jar]]
+
 ### May 10th, 2014 - Version 1.8.0 Snapshot updated
 
 The main goals are
