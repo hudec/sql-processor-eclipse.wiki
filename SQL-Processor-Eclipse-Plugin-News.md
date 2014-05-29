@@ -1,8 +1,20 @@
 ## News
 
+### May 99th, 2014 - Version 1.8.1 Snapshot
+
+The SQLEP 1.8.1 Snapshot is ready and released. Some bugs fixes are provided. For more info please see issues related to this release.
+
+The SQLEP can be downloaded from P2 repository or directly from
+
+* [[http://sql-processor.org/plugins/org.sqlproc.dsl-1.8.1-SNAPSHOT.jar]]
+* [[http://sql-processor.org/plugins/org.sqlproc.dsl.ui-1.8.1-SNAPSHOT.jar]]
+
+
 ### May 20th, 2014 - Version 1.8.0
 
-The SQLEP 1.8.0 is ready and released. **For this release the new STS 3.5.0 and Java 7 are required.** This version is devoted to SQLP 2.3.0. The main new feature is ID generators support.
+The SQLEP 1.8.0 is ready and released. **For this release the new STS 3.5.0 and Java 7 are required.** (More info can be found at [IDE Setup and Coding Standards](https://github.com/hudec/sql-processor/wiki/IDE-Setup-and-Coding-Standards).
+
+This version is devoted to SQLP 2.3.0. The main new feature is ID generators support.
 
 More info can be found in the [SQLP 2.3.0 and SQLEP 1.8.0 Tutorial](https://github.com/hudec/sql-processor/wiki/SQLP-2.3.0-and-SQLEP-1.8.0-Tutorial).  
 
@@ -23,7 +35,7 @@ More info can be found in the upcoming [SQLP 2.3.0 and SQLEP 1.8.0 Tutorial](htt
 
 ### April 21th, 2014 - Version 1.8.0 Snapshot
 
-The SQLEP 1.8.0 is ready and released. **For this release the new STS 3.5.0 and Java 7 are required.** For more info please see [IDE Setup and Coding Standards](https://github.com/hudec/sql-processor/wiki/IDE Setup and Coding Standards)
+The SQLEP 1.8.0 Snapshot is ready and released. **For this release the new STS 3.5.0 and Java 7 are required.** For more info please see [IDE Setup and Coding Standards](https://github.com/hudec/sql-processor/wiki/IDE Setup and Coding Standards)
 
  The SQLEP can be downloaded directly from
 
