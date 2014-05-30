@@ -1,13 +1,13 @@
 ## News
 
-### May 29th, 2014 - Version 1.8.1 Snapshot
+### May 30th, 2014 - Version 1.8.1
 
-The SQLEP 1.8.1 Snapshot is ready and released. Some bugs fixes are provided. For more info please see issues related to this release.
+The SQLEP 1.8.1 is ready and released. Some bugs fixes are provided. For more info please see issues related to this release.
 
 The SQLEP can be downloaded from P2 repository or directly from
 
-* [[http://sql-processor.org/plugins/org.sqlproc.dsl-1.8.1-SNAPSHOT.jar]]
-* [[http://sql-processor.org/plugins/org.sqlproc.dsl.ui-1.8.1-SNAPSHOT.jar]]
+* [[http://sql-processor.org/plugins/org.sqlproc.dsl-1.8.1.jar]]
+* [[http://sql-processor.org/plugins/org.sqlproc.dsl.ui-1.8.1.jar]]
 
 
 ### May 20th, 2014 - Version 1.8.0
