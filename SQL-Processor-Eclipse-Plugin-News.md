@@ -1,5 +1,14 @@
 ## News
 
+### June 6th, 2014 - Version 1.9.0 Snapshot
+
+The new experimental SQLEP 1.9.0 is ready and released. This version is the first step to final version 2.0.0. The Java code has been moved do Xtend. The build system has benn moved to Buckminster.
+
+The SQLEP can be downloaded from P2 repository or directly from
+
+* [[http://sql-processor.org/plugins/org.sqlproc.dsl-1.9.0-SNAPSHOT.jar]]
+* [[http://sql-processor.org/plugins/org.sqlproc.dsl.ui-1.9.0-SNAPSHOT.jar]]
+
 ### May 30th, 2014 - Version 1.8.1
 
 The SQLEP 1.8.1 is ready and released. Some bugs fixes are provided. For more info please see issues related to this release.
