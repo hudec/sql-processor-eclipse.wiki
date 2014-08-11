@@ -2,7 +2,7 @@
 
 ### August 11th, 2014 - Version 1.9.1
 
-Due to the bug in the STS 3.5.1 STS 3.5.1 regarding Maven projects the STS 1.9.0 won't be release. So the SQLEP 1.9.1 based on STS 3.6.0 is ready and released. More info can be found at [IDE Setup and Coding Standards](https://github.com/hudec/sql-processor/wiki/IDE-Setup-and-Coding-Standards).
+Due to the bug in the STS 3.5.1 regarding Maven projects the STS 1.9.0 won't be release. So the SQLEP 1.9.1 based on STS 3.6.0 is ready and released. More info can be found at [IDE Setup and Coding Standards](https://github.com/hudec/sql-processor/wiki/IDE-Setup-and-Coding-Standards).
 
 The SQLEP can be downloaded from P2 repository or directly from
 
