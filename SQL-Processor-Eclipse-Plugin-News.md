@@ -1,5 +1,14 @@
 ## News
 
+### August 11th, 2014 - Version 1.9.1
+
+Due to the bug in the STS 3.5.1 STS 3.5.1 regarding Maven projects the STS 1.9.0 won't be release. So the SQLEP 1.9.1 based on STS 3.6.0 is ready and released. More info can be found at [[IDE Setup and Coding Standards]].
+
+The SQLEP can be downloaded from P2 repository or directly from
+
+* [[http://sql-processor.org/plugins/org.sqlproc.dsl-1.9.1.jar]]
+* [[http://sql-processor.org/plugins/org.sqlproc.dsl.ui-1.9.1.jar]]
+
 ### June 6th, 2014 - Version 1.9.0 Snapshot
 
 The new experimental SQLEP 1.9.0 is ready and released. This version is the first step to the final version 2.0.0. The Java code has been moved do Xtend. The build system has benn moved to Buckminster.
