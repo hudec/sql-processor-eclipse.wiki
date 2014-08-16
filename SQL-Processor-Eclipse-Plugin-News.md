@@ -6,7 +6,7 @@ The SQLEP 1.9.2 is ready and released. In this release the build system is dual,
 * [Buckminster](http://www.eclipse.org/buckminster/)
 * [Tycho](http://www.eclipse.org/tycho/)
 
-The completely new feature is the standalone SQLEP. It it devoted to developers, which don't use STS.
+**The completely new feature is the standalone SQLEP**. It it devoted to developers, which don't use STS.
 It can be downloaded from [[http://sql-processor.org/sqlep.jar]]. More info can be found at [SQLEP Standalone generator](https://github.com/hudec/sql-processor/wiki/SQLEP-standalone-generator).
 
 The SQLEP can be downloaded from P2 repository or directly from
