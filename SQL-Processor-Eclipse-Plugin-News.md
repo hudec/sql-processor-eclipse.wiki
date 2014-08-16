@@ -1,5 +1,20 @@
 ## News
 
+### August 16th, 2014 - Version 1.9.2
+
+The SQLEP 1.9.2 is ready and released. In this release the build system is dual, based on
+* [Buckminster](http://www.eclipse.org/buckminster/)
+* [Tycho](http://www.eclipse.org/tycho/)
+
+The completely new feature is the standalone SQLEP. It it devoted to command line based generation of all META artefacts and Java source files from DB.
+It can be downloaded from [[http://sql-processor.org/sqlep.jar]]. More info can be found at [SQLEP Standalone generator](https://github.com/hudec/sql-processor/wiki/SQLEP-standalone-generator).
+
+The SQLEP can be downloaded from P2 repository or directly from
+
+* [[http://sql-processor.org/plugins/org.sqlproc.dsl-1.9.2.jar]]
+* [[http://sql-processor.org/plugins/org.sqlproc.dsl.ui-1.9.2.jar]]
+
+
 ### August 11th, 2014 - Version 1.9.1
 
 Due to the bug in the STS 3.5.1 regarding Maven projects the STS 1.9.0 won't be released. So the SQLEP 1.9.1 based on STS 3.6.0 is ready and released. More info can be found at [IDE Setup and Coding Standards](https://github.com/hudec/sql-processor/wiki/IDE-Setup-and-Coding-Standards).
@@ -11,7 +26,7 @@ The SQLEP can be downloaded from P2 repository or directly from
 
 ### June 6th, 2014 - Version 1.9.0 Snapshot
 
-The new experimental SQLEP 1.9.0 is ready and released. This version is the first step to the final version 2.0.0. The Java code has been moved do Xtend. The build system has benn moved to Buckminster.
+The new experimental SQLEP 1.9.0 is ready and released. This version is the first step to the final version 2.0.0. The Java code has been moved do Xtend. The build system has been moved to Buckminster.
 
 The SQLEP can be downloaded from P2 repository or directly from
 
