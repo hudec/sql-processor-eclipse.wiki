@@ -1,5 +1,9 @@
 ## News
 
+### September 14th, 2014 - Version 1.9.3
+
+The SQLP version 1.9.3 is available. In this release just a couple of minor fixes is provided. For more info please see issues related to this release. 
+
 ### August 16th, 2014 - Version 1.9.2
 
 The SQLEP 1.9.2 is ready and released. In this release the build system is dual, based on
