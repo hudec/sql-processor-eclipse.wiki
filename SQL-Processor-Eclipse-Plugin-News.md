@@ -2,7 +2,8 @@
 
 ### December 26th, 2014 - Version 1.9.4 Snapshot
 
-The new SQLEP 1.9.4 is ready and released. In this version there's a new control directive - TODO
+The new SQLEP 1.9.4 is ready and released. In this version there's a new control directive - `pojogen-enum-for-check-constraints`. More info can be found in the upcoming [SQLP 2.4.0 and SQLEP 1.9.4 Tutorial](https://github.com/hudec/sql-processor/wiki/SQLP-2.4.0-and-SQLEP-1.9.4-Tutorial).  
+
 
 The SQLEP can be downloaded from P2 repository or directly from
 
