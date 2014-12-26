@@ -1,5 +1,14 @@
 ## News
 
+### December 26th, 2014 - Version 1.9.4 Snapshot
+
+The new SQLEP 1.9.4 is ready and released. In this version there's a new control directive - TODO
+
+The SQLEP can be downloaded from P2 repository or directly from
+
+* [[http://sql-processor.org/plugins/org.sqlproc.dsl-1.9.4-SNAPSHOT.jar]]
+* [[http://sql-processor.org/plugins/org.sqlproc.dsl.ui-1.9.4-SNAPSHOT.jar]]
+
 ### September 14th, 2014 - Version 1.9.3
 
 The SQLP version 1.9.3 is available. In this release just a couple of minor fixes is provided. For more info please see issues related to this release. 
