@@ -10,8 +10,8 @@ The new experimental SQLEP 2.0.0 is ready and released. In this version the Xten
 
 The SQLEP can be downloaded from P2 repository or directly from
 
-* [[http://sql-processor.org/plugins/org.sqlproc.dsl-2.0.0-SNAPSHOT.jar]]
-* [[http://sql-processor.org/plugins/org.sqlproc.dsl.ui-2.0.0-SNAPSHOT.jar]]
+* [[http://sql-processor.org/plugins/org.sqlproc.dsl-2.0.0.jar]]
+* [[http://sql-processor.org/plugins/org.sqlproc.dsl.ui-2.0.0.jar]]
 
 ### January 15th, 2015 - Version 1.9.4
 
