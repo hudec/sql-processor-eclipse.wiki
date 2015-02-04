@@ -1,8 +1,12 @@
 ## News
 
-### January 25th, 2015 - Version 2.0.0 Snapshot
+### February 4th, 2015 - Version 2.0.0
 
-The new experimental SQLEP 2.0.0 Snapshot is ready and released. In this version the Xtend grammar has been completely rewritten (one of more steps to model APP). More info can be found in the upcoming [SQLEP 2.0.0 Tutorial](https://github.com/hudec/sql-processor/wiki/SQLEP-2.0.0-Tutorial).  
+The new experimental SQLEP 2.0.0 is ready and released. In this version the Xtend grammar has been completely rewritten (one of more steps to model APP). More info can be found in the upcoming [SQLEP 2.0.0 Tutorial](https://github.com/hudec/sql-processor/wiki/SQLEP-2.0.0-Tutorial).  
+
+**This is the last SQLEP release. The new followers projects are**
+* [https://github.com/hudec/sql-processor-meta] - devoted to META SQL
+* [https://github.com/hudec/sql-processor-model] - devoted to POJO, DAO and APP 
 
 The SQLEP can be downloaded from P2 repository or directly from
 
