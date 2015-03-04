@@ -34,11 +34,13 @@ The SQLEP has been split into 2 specialized plugins
 The SQL Processor Model Plugin is available from the next P2 repos:
 * [[http://sql-processor.org/plugins/model-milestones/]]
 * [[http://sql-processor.org/plugins/model-releases/]]
+
 The standalone SQLMOP can be downloaded from [[http://sql-processor.org/sqlmodel.jar]]
 
 The SQL Processor META Plugin is available from the next P2 repos:
 * [[http://sql-processor.org/plugins/meta-milestones/]]
 * [[http://sql-processor.org/plugins/meta-releases/]]
+
 The standalone SQLMEP can be downloaded from [[http://sql-processor.org/sqlmeta.jar]]
 
 ###More resources
