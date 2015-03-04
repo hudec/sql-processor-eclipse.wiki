@@ -14,11 +14,6 @@ The **SQL Processor Eclipse Plugin (SQLEP)** enables smart edition of the SQL Pr
 
 **This site is primarily dedicated to the SQLEP. The SQLP can found at [[https://github.com/hudec/sql-processor/wiki]].**
 
-## SQLMOP, SQLMEP - new generation of SQLEP
-The SQLEP has been split into 2 specialized plugins
-* SQLMOP - SQL Processor Model Plugin, devoted to POJO, DAO and APP 
-* SQLMEP - SQL Processor META Plugin, devoted to META SQL
-
 ###Available resources
 The SQL Processor Eclipse Plugin is available from the next P2 repos:
 * [[http://sql-processor.org/plugins/milestones/]]
@@ -29,6 +24,22 @@ The latest version of the SQLEP can be also downloaded from
 * [[http://sql-processor.org/plugins/org.sqlproc.dsl.ui-1.9.4.jar]]
 
 The standalone SQLEP can be downloaded from [[http://sql-processor.org/sqlep.jar]]
+
+## SQLMOP, SQLMEP - new generation of SQLEP
+The SQLEP has been split into 2 specialized plugins
+* SQLMOP - SQL Processor Model Plugin, devoted to POJO, DAO and APP 
+* SQLMEP - SQL Processor META Plugin, devoted to META SQL
+
+###Available resources
+The SQL Processor Model Plugin is available from the next P2 repos:
+* [[http://sql-processor.org/plugins/model-milestones/]]
+* [[http://sql-processor.org/plugins/model-releases/]]
+The standalone SQLMOP can be downloaded from [[http://sql-processor.org/sqlmodel.jar]]
+
+The SQL Processor META Plugin is available from the next P2 repos:
+* [[http://sql-processor.org/plugins/meta-milestones/]]
+* [[http://sql-processor.org/plugins/meta-releases/]]
+The standalone SQLMEP can be downloaded from [[http://sql-processor.org/sqlmeta.jar]]
 
 ###More resources
 * The primary SQL Processor site can be found at [[http://sql-processor.org/]]
