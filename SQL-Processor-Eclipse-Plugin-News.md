@@ -2,7 +2,7 @@
 
 ### March 4th, 2015 - Version 2.1.0 SNAP
 
-The new SQLEP 20.1.0 Snapshot is ready. In this release just a couple of minor fixes is provided. For more info please see issues related to this release. 
+The new SQLEP 2.1.0 Snapshot is ready. In this release just a couple of minor fixes is provided. For more info please see issues related to this release. 
 
 The new SQLEP plugins - SQLMEP and SQLMOP 2.1.0 Snaphost are ready. More info can be found in the upcoming [SQLEP 2.1.0 Tutorial](https://github.com/hudec/sql-processor/wiki/SQLEP-2.1.0-Tutorial).  
 
