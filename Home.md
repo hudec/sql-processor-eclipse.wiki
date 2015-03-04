@@ -14,6 +14,11 @@ The **SQL Processor Eclipse Plugin (SQLEP)** enables smart edition of the SQL Pr
 
 **This site is primarily dedicated to the SQLEP. The SQLP can found at [[https://github.com/hudec/sql-processor/wiki]].**
 
+## SQLMOP, SQLMEP - new generation of SQLEP
+The SQLEP has been split into 2 specialized plugins
+* SQLMOP - SQL Processor Model Plugin, devoted to POJO, DAO and APP 
+* SQLMEP - SQL Processor META Plugin, devoted to META SQL
+
 ###Available resources
 The SQL Processor Eclipse Plugin is available from the next P2 repos:
 * [[http://sql-processor.org/plugins/milestones/]]
