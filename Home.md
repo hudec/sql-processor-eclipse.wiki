@@ -14,14 +14,14 @@ The **SQL Processor Eclipse Plugin (SQLEP)** enables smart edition of the SQL Pr
 
 **This site is primarily dedicated to the SQLEP. The SQLP can found at [[https://github.com/hudec/sql-processor/wiki]].**
 
-###Available resources
+###Available resources - this is the last SQLEP release
 The SQL Processor Eclipse Plugin is available from the next P2 repos:
 * [[http://sql-processor.org/plugins/milestones/]]
 * [[http://sql-processor.org/plugins/releases/]]
 
 The latest version of the SQLEP can be also downloaded from 
-* [[http://sql-processor.org/plugins/org.sqlproc.dsl-1.9.4.jar]]
-* [[http://sql-processor.org/plugins/org.sqlproc.dsl.ui-1.9.4.jar]]
+* [[http://sql-processor.org/plugins/org.sqlproc.dsl-2.0.1.jar]]
+* [[http://sql-processor.org/plugins/org.sqlproc.dsl.ui-2.0.1.jar]]
 
 The standalone SQLEP can be downloaded from [[http://sql-processor.org/sqlep.jar]]
 
