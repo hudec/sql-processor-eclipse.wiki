@@ -1,8 +1,8 @@
 ## News
 
-### April 5th, 2015 - Version 2.1.0
+### April 6th, 2015 - Version 2.1.1
 
-The new SQLEP plugins - SQLMEP and SQLMOP 2.1.0 are ready and released. More info can be found in the upcoming [SQLEP 2.1.0 Tutorial](https://github.com/hudec/sql-processor/wiki/SQLEP-2.1.0-Tutorial).  
+The new SQLEP plugins - SQLMEP and SQLMOP 2.1.1 are ready and released. More info can be found in the upcoming [SQLEP 2.1.0 Tutorial](https://github.com/hudec/sql-processor/wiki/SQLEP-2.1.0-Tutorial).  
 
 **Also SQLP 2.5.3 is ready and aligned with these new plugins.**
 
