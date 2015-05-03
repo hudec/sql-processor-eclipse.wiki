@@ -1,5 +1,10 @@
 ## News
 
+
+### May 3rd, 2015 - Version 2.2.0
+
+The new SQLEP plugins - SQLMEP and SQLMOP 2.2.0 are ready and released. This release is aligned with the new SQLP 2.6.0 plugins. There's also one new control directive `metagen-sqltype-meta-type`. More info can be found in the upcoming [SQLEP 2.2.0 Tutorial](https://github.com/hudec/sql-processor/wiki/SQLEP-2.2.0-Tutorial).
+
 ### April 9th, 2015 - Version 2.1.2
 
 The new SQLEP plugins - SQLMEP and SQLMOP 2.1.2 are ready and released. In this release just a couple of minor fixes are provided. For more info please see issues related to this release. 
