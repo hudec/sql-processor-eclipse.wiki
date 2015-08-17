@@ -1,5 +1,8 @@
 ## News
 
+### August 17th, 2015 - Version 2.3.7
+
+The new SQLEP plugins - SQLMEP and SQLMOP 2.3.7 are ready and released. In this release just a couple of minor fixes are provided. For more info please see issues related to this release. 
 
 ### May 21th, 2015 - Version 2.3.0
 
