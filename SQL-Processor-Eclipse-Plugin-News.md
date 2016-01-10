@@ -1,7 +1,7 @@
 ## News
 
-### August 26th, 2015 - Version 2.4.1
-The new SQLEP plugins - SQLMEP and SQLMOP 2.3.7 are ready and released. In this release there's a completely new way the indexes in POJO are generated. Also the indexes and constraints are now ordered. More info can be found in the upcoming [SQLEP 2.4.1 Tutorial](https://github.com/hudec/sql-processor/wiki/SQLEP-2.4.1-Tutorial). This release is aligned with SQLP 3.1.0.
+### August 26th, 2015 - Version 2.4.2
+The new SQLEP plugins - SQLMEP and SQLMOP 2.3.7 are ready and released. In this release there's a completely new way the indexes in POJO are generated. Also the indexes and constraints are now ordered. More info can be found in the upcoming [SQLEP 2.4.2 Tutorial](https://github.com/hudec/sql-processor/wiki/SQLEP-2.4.2-Tutorial). This release is aligned with SQLP 3.1.0.
 
 ### August 17th, 2015 - Version 2.3.7
 
