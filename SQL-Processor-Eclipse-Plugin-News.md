@@ -1,5 +1,11 @@
 ## News
 
+### February 12th, 2016 - Version 2.5.0
+
+The new SQLEP plugins - SQLMEP and SQLMOP 2.5.0 are ready and released. In this release the new method **getProcessingId** has been added to generated POJOs.
+
+This realease is aligned with the SQLMP 3.1.5. For more info please see [SQLP 3.1.5 Tutorial](https://github.com/hudec/sql-processor/wiki/SQLP-3.1.5-Tutorial).
+
 ### August 26th, 2015 - Version 2.4.2
 The new SQLEP plugins - SQLMEP and SQLMOP 2.3.7 are ready and released. In this release there's a completely new way the indexes in POJO are generated. Also the indexes and constraints are now ordered. More info can be found in the upcoming [SQLEP 2.4.2 Tutorial](https://github.com/hudec/sql-processor/wiki/SQLEP-2.4.2-Tutorial). This release is aligned with SQLP 3.1.0.
 
