@@ -4,8 +4,8 @@
 - [SQL Processor News](https://github.com/hudec/sql-processor/wiki/SQL-Processor-News)
 - [SQL Processor Eclipse Plugin Home](https://github.com/hudec/sql-processor-eclipse/wiki)
 - [SQL Processor Eclipse Plugin News](https://github.com/hudec/sql-processor-eclipse/wiki/SQL-Processor-Eclipse-Plugin-News)
-- [SQLP and SQLEP Tutorials](https://github.com/hudec/sql-processor/wiki/Tutorials)
-- [SQLEP Control directives](https://github.com/hudec/sql-processor/wiki/SQLEP-Control-directives)
+- [SQLP and SQLM*P Tutorials](https://github.com/hudec/sql-processor/wiki/Tutorials)
+- [SQLM*P Control directives](https://github.com/hudec/sql-processor/wiki/SQLEP-Control-directives)
 - Basic Tutorials
     - [10 minutes Tutorial](https://github.com/hudec/sql-processor/wiki/10-minutes-tutorial)
     - [Simple Tutorial](https://github.com/hudec/sql-processor/wiki/Simple-Tutorial)
@@ -37,17 +37,17 @@
     - [Common processing cache](https://github.com/hudec/sql-processor/wiki/Common-Processing-Cache)
     - [Perform a new release](https://github.com/hudec/sql-processor/wiki/Perform-a-new-release)
     - [SQLP archetypes](https://github.com/hudec/sql-processor/wiki/SQLP-archetypes)
-- The Eclipse Plugin (SQLEP) Tutorials
+- The Eclipse Plugin Tutorials
     - [SQLMEP Basic Tutorial](https://github.com/hudec/sql-processor/wiki/SQLMEP-Basic-Tutorial)
     - [SQLMOP POJO modelling](https://github.com/hudec/sql-processor/wiki/SQLMOP-POJO-modelling)
     - [SQLMOP POJO generation](https://github.com/hudec/sql-processor/wiki/SQLMOP-POJO-generation)
-    - [SQLMOP POJO advanced generation](https://github.com/hudec/sql-processor/wiki/SQLMOP-POJO-advanced-generation)
+    - [SQLMOP POJO generation II](https://github.com/hudec/sql-processor/wiki/SQLMOP-POJO-generation-II)
     - [SQLMEP META SQL generation](https://github.com/hudec/sql-processor/wiki/SQLMEP-META-SQL-generation)
     - [SQLMOP DAO modelling](https://github.com/hudec/sql-processor/wiki/SQLMOP-DAO-modelling)
     - [SQLMOP DAO generation](https://github.com/hudec/sql-processor/wiki/SQLMOP-DAO-generation)
-    - [SQLMEP META SQL advanced generation](https://github.com/hudec/sql-processor/wiki/SQLMEP-META-SQL-advanced-generation)
-- The REST
-    - [SQLP 2.1.1 and SQLEP 1.5 Tut.](https://github.com/hudec/sql-processor/wiki/SQLP-2.1.1-and-SQLEP-1.5-Tutorial)
+    - [SQLMEP META SQL generation II](https://github.com/hudec/sql-processor/wiki/SQLMEP-META-SQL-generation-II)
+    - [SQLM*P Functions and Procedures](https://github.com/hudec/sql-processor/wiki/SQLMEP-SQLMOP-Functions-and-Procedures)
+- The Improvements
     - [SQLP 2.2.0 and SQLEP 1.6 Tut.](https://github.com/hudec/sql-processor/wiki/SQLP-2.2.0-and-SQLEP-1.6-Tutorial)
     - [SQLP 2.2.1 and SQLEP 1.7 Tut.](https://github.com/hudec/sql-processor/wiki/SQLP-2.2.1-and-SQLEP-1.7-Tutorial)
     - [SQLP 2.2.2 and SQLEP 1.7.1 Tut.](https://github.com/hudec/sql-processor/wiki/SQLP-2.2.2-and-SQLEP-1.7.1-Tutorial)
@@ -56,6 +56,7 @@
     - [SQLEP 1.7.5 Tutorial](https://github.com/hudec/sql-processor/wiki/SQLEP-1.7.5-Tutorial)
     - [SQLEP 1.7.6 Tutorial](https://github.com/hudec/sql-processor/wiki/SQLEP-1.7.6-Tutorial)
     - [SQLEP 1.7.7 Tutorial](https://github.com/hudec/sql-processor/wiki/SQLEP-1.7.7-Tutorial)
+    - [SQLP 1.9.x Changes Tutorial](https://github.com/hudec/sql-processor/wiki/SQLP-1.9.x-Changes-Tutorial)
     - [SQLP 2.2.6 and SQLEP 1.7.8 Tut.](https://github.com/hudec/sql-processor/wiki/SQLP-2.2.6-and-SQLEP-1.7.8-Tutorial)
     - [SQLP 2.3.0 and SQLEP 1.8.0 Tut.](https://github.com/hudec/sql-processor/wiki/SQLP-2.3.0-and-SQLEP-1.8.0-Tutorial)
     - [SQLEP standalone](https://github.com/hudec/sql-processor/wiki/SQLEP-standalone-generator)
