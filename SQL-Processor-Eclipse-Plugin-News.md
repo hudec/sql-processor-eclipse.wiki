@@ -1,5 +1,9 @@
 ## News
 
+### February 20th, 2016 - Version 2.5.1 SNAP
+
+The prepared SQLEP plugins - SQLMEP and SQLMOP 2.5.1 are support H2 database. For the sample please see https://github.com/hudec/sql-processor/tree/master/simple-samples/simple-h2.
+
 ### February 12th, 2016 - Version 2.5.0
 
 The new SQLEP plugins - SQLMEP and SQLMOP 2.5.0 are ready and released. In this release the new method **getProcessingId** has been added to generated POJOs.
