@@ -2,7 +2,7 @@
 
 ### March 22th, 2016 - Version 2.6.0 SNAP
 
-Based on Xtext SDK 2.10 SNAP. Build system is again based on Maven and Tycho
+Based on Xtext SDK 2.10 SNAP and upcoming Neon. Build system is again based on Maven and Tycho.
 
 Standalone SQLMEP/SQLMOP
 
