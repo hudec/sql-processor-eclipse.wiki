@@ -1,5 +1,21 @@
 ## News
 
+### March 22th, 2016 - Version 2.6.0 SNAP
+
+Based on Xtext SDK 2.10 SNAP. Build system is again based on Maven and Tycho
+
+Standalone SQLMEP/SQLMOP
+
+* http://sql-processor.org/sqlmeta.jar
+* http://sql-processor.org/sqlmodel.jar
+
+SQLMEP/SQLMOP for IDE (dropins)
+
+* http://sql-processor.org/plugins/org.sqlproc.meta-2.6.0-SNAPSHOT.jar
+* http://sql-processor.org/plugins/org.sqlproc.meta.ui-2.6.0-SNAPSHOT.jar
+* http://sql-processor.org/plugins/org.sqlproc.model-2.6.0-SNAPSHOT.jar
+* http://sql-processor.org/plugins/org.sqlproc.model.ui-2.6.0-SNAPSHOT.jar
+
 ### February 20th, 2016 - Version 2.5.1 SNAP
 
 The prepared SQLEP plugins - SQLMEP and SQLMOP 2.5.1 support H2 database. For the sample please see https://github.com/hudec/sql-processor/tree/master/simple-samples/simple-h2.
