@@ -1,6 +1,6 @@
 ## News
 
-### March 22th, 2016 - Version 2.6.0 SNAP
+### September 16th, 2016 - Version 2.6.0 SNAP
 
 Based on Xtext SDK 2.10 SNAP and upcoming Neon. Build system is again based on Maven and Tycho.
 
