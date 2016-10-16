@@ -12,6 +12,10 @@ Based on the inputs the final SQL query/statement is generated. The parameters a
 
 The **SQL Processor Eclipse Plugin (SQLEP)** enables smart edition of the SQL Processor (SQLP) artifacts, POJO and DAO modelling and SQLP artifacts generation based on DB model (including all META SQL statements, POJO and DAO Java code).
 
+The SQLEP has been split into 2 specialized plugins
+* SQLMOP - SQL Processor Model Plugin, devoted to POJO, DAO and APP 
+* SQLMEP - SQL Processor META Plugin, devoted to META SQL
+
 **This site is primarily dedicated to the SQLEP. The SQLP can found at [[https://github.com/hudec/sql-processor/wiki]].**
 
 ###Available resources - this is the last SQLEP release
@@ -19,31 +23,16 @@ The SQL Processor Eclipse Plugin is available from the next P2 repos:
 * [[http://sql-processor.org/plugins/milestones/]]
 * [[http://sql-processor.org/plugins/releases/]]
 
-The latest version of the SQLEP can be also downloaded from 
-* [[http://sql-processor.org/plugins/org.sqlproc.dsl-2.0.1.jar]]
-* [[http://sql-processor.org/plugins/org.sqlproc.dsl.ui-2.0.1.jar]]
-
-The standalone SQLEP can be downloaded from [[http://sql-processor.org/sqlep.jar]]
-
-## SQLMOP, SQLMEP - new generation of SQLEP
-The SQLEP has been split into 2 specialized plugins
-* SQLMOP - SQL Processor Model Plugin, devoted to POJO, DAO and APP 
-* SQLMEP - SQL Processor META Plugin, devoted to META SQL
-
-###Available resources
-The SQL Processor Model Plugin is available from the next P2 repos:
-* [[http://sql-processor.org/plugins/model-milestones/]]
-* [[http://sql-processor.org/plugins/model-releases/]]
-
-The standalone SQLMOP can be downloaded from [[http://sql-processor.org/sqlmodel.jar]]
-
-The SQL Processor META Plugin is available from the next P2 repos:
-* [[http://sql-processor.org/plugins/meta-milestones/]]
-* [[http://sql-processor.org/plugins/meta-releases/]]
-
+The latest version of the SQLMEP (part of SQLEP) can be also downloaded from 
+* [[http://sql-processor.org/plugins/org.sqlproc.meta_2.6.0.jar]]
+* [[http://sql-processor.org/plugins/org.sqlproc.meta.ui_2.6.0.jar]]
 The standalone SQLMEP can be downloaded from [[http://sql-processor.org/sqlmeta.jar]]
+
+The latest version of the SQLMOP (part of SQLEP) can be also downloaded from 
+* [[http://sql-processor.org/plugins/org.sqlproc.model_2.6.0.jar]]
+* [[http://sql-processor.org/plugins/org.sqlproc.model.ui_2.6.0.jar]]
+The standalone SQLMOP can be downloaded from [[http://sql-processor.org/sqlmodel.jar]]
 
 ###More resources
 * The primary SQL Processor site can be found at [[http://sql-processor.org/]]
 * All the Tutorials and the Reference Guide can be found at [Tutorials](https://github.com/hudec/sql-processor/wiki/Tutorials)
-* Continuous integration at [[https://buildhive.cloudbees.com/job/hudec/job/sql-processor-eclipse/]]
