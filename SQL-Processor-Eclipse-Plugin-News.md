@@ -11,10 +11,10 @@ Standalone SQLMEP/SQLMOP
 
 SQLMEP/SQLMOP for IDE (dropins)
 
-* http://sql-processor.org/plugins/org.sqlproc.meta-2.6.0.jar
-* http://sql-processor.org/plugins/org.sqlproc.meta.ui-2.6.0.jar
-* http://sql-processor.org/plugins/org.sqlproc.model-2.6.0.jar
-* http://sql-processor.org/plugins/org.sqlproc.model.ui-2.6.0.jar
+* http://sql-processor.org/plugins/org.sqlproc.meta_2.6.0.jar
+* http://sql-processor.org/plugins/org.sqlproc.meta.ui_2.6.0.jar
+* http://sql-processor.org/plugins/org.sqlproc.model_2.6.0.jar
+* http://sql-processor.org/plugins/org.sqlproc.model.ui_2.6.0.jar
 
 **The next control directives have been changed: `pojo` to `is-pojo`, `table` to `is-table`, `procedure` to `is-procedure`, `function` to `is-function`.**
 
