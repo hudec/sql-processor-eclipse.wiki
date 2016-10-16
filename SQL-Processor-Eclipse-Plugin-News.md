@@ -1,5 +1,23 @@
 ## News
 
+### September 26th, 2016 - Version 2.6.0 SNAP
+
+Based on Xtext SDK 2.10 and Neon. Build system is again based on Maven and Tycho.
+
+Standalone SQLMEP/SQLMOP
+
+* http://sql-processor.org/sqlmeta.jar
+* http://sql-processor.org/sqlmodel.jar
+
+SQLMEP/SQLMOP for IDE (dropins)
+
+* http://sql-processor.org/plugins/org.sqlproc.meta-2.6.0.jar
+* http://sql-processor.org/plugins/org.sqlproc.meta.ui-2.6.0.jar
+* http://sql-processor.org/plugins/org.sqlproc.model-2.6.0.jar
+* http://sql-processor.org/plugins/org.sqlproc.model.ui-2.6.0.jar
+
+**The next control directives have been changed: `pojo` to `is-pojo`, `table` to `is-table`, `procedure` to `is-procedure`, `function` to `is-function`.**
+
 ### September 16th, 2016 - Version 2.6.0 SNAP
 
 Based on Xtext SDK 2.10 SNAP and upcoming Neon. Build system is again based on Maven and Tycho.
