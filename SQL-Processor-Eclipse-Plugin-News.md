@@ -1,5 +1,24 @@
 ## News
 
+### May 7th, 2017 - Version 2.7.0
+
+Based on Xtext SDK 2.10 and Neon. Build system is again based on Maven and Tycho.
+
+Standalone SQLMEP/SQLMOP
+
+* http://sql-processor.org/sqlmeta.jar
+* http://sql-processor.org/sqlmodel.jar
+
+SQLMEP/SQLMOP for IDE (dropins)
+
+* http://sql-processor.org/plugins/org.sqlproc.meta_2.7.0.jar
+* http://sql-processor.org/plugins/org.sqlproc.meta.ui_2.7.0.jar
+* http://sql-processor.org/plugins/org.sqlproc.model_2.7.0.jar
+* http://sql-processor.org/plugins/org.sqlproc.model.ui_2.7.0.jar
+
+As a default the java.time.* attributes are generated instead of java.sql.* ones.
+**All setters _setXYZ have been replaced with withXYZ ones.**
+
 ### September 26th, 2016 - Version 2.6.0 SNAP
 
 Based on Xtext SDK 2.10 and Neon. Build system is again based on Maven and Tycho.
