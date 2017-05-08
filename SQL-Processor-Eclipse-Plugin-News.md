@@ -11,10 +11,10 @@ Standalone SQLMEP/SQLMOP
 
 SQLMEP/SQLMOP for IDE (dropins)
 
-* http://sql-processor.org/plugins/org.sqlproc.meta_2.7.0.jar
-* http://sql-processor.org/plugins/org.sqlproc.meta.ui_2.7.0.jar
-* http://sql-processor.org/plugins/org.sqlproc.model_2.7.0.jar
-* http://sql-processor.org/plugins/org.sqlproc.model.ui_2.7.0.jar
+* http://sql-processor.org/plugins/org.sqlproc.meta-2.7.0.jar
+* http://sql-processor.org/plugins/org.sqlproc.meta.ui-2.7.0.jar
+* http://sql-processor.org/plugins/org.sqlproc.model-2.7.0.jar
+* http://sql-processor.org/plugins/org.sqlproc.model.ui-2.7.0.jar
 
 As a default the java.time.* attributes are generated instead of java.sql.* ones.
 **All setters _setXYZ have been replaced with withXYZ ones.**
