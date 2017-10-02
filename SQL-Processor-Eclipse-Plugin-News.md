@@ -1,5 +1,16 @@
 ## News
 
+### October 2nd, 2017 - Version 2.7.1
+
+Standalone SQLMEP/SQLMOP
+
+* http://sql-processor.org/sqlmeta.jar
+* http://sql-processor.org/sqlmodel.jar
+
+Resolved issues
+
+* generated DAO API fixed  
+
 ### May 7th, 2017 - Version 2.7.0
 
 Based on Xtext SDK 2.10 and Neon. Build system is again based on Maven and Tycho.
