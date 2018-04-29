@@ -1,5 +1,17 @@
 ## News
 
+### April 29th, 2018 - Version 2.7.2
+
+Standalone SQLMEP/SQLMOP
+
+* http://sql-processor.org/sqlmeta.jar
+* http://sql-processor.org/sqlmodel.jar
+
+Resolved issues
+
+* Oracle 12
+* PostgeSQL 10
+
 ### October 2nd, 2017 - Version 2.7.1
 
 Standalone SQLMEP/SQLMOP
