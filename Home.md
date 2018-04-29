@@ -20,9 +20,9 @@ The **SQLEP** has been split into 2 specialized plugins
 
 ###Available resources - this is the last SQLEP release
 The SQL Processor Eclipse Plugin is available from the next P2 repos:
+**(no more available due to lack of Buckminster)**
 * [[http://sql-processor.org/plugins/milestones/]]
 * [[http://sql-processor.org/plugins/releases/]]
-- no more available due to lack of Buckminster
 
 The latest version of the SQLMEP (part of SQLEP) can be also downloaded from 
 * [[http://sql-processor.org/plugins/org.sqlproc.meta-2.7.2.jar]]
