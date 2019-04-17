@@ -21,21 +21,21 @@ The **SQLEP** has been split into 2 specialized plugins
 ###Available resources - this is the last SQLEP release
 The SQL Processor Eclipse Plugin is available from the next P2 repos:
 **(no more available due to lack of Buckminster)**
-* [[http://sql-processor.org/plugins/milestones/]]
-* [[http://sql-processor.org/plugins/releases/]]
+* [[http://sql-processor.eu/plugins/milestones/]]
+* [[http://sql-processor.eu/plugins/releases/]]
 
 The latest version of the SQLMEP (part of SQLEP) can be also downloaded from 
-* [[http://sql-processor.org/plugins/org.sqlproc.meta-2.7.2.jar]]
-* [[http://sql-processor.org/plugins/org.sqlproc.meta.ui-2.7.2.jar]]
+* [[http://sql-processor.eu/plugins/org.sqlproc.meta-2.7.2.jar]]
+* [[http://sql-processor.eu/plugins/org.sqlproc.meta.ui-2.7.2.jar]]
 
-The standalone SQLMEP can be downloaded from [[http://sql-processor.org/sqlmeta.jar]]
+The standalone SQLMEP can be downloaded from [[http://sql-processor.eu/sqlmeta.jar]]
 
 The latest version of the SQLMOP (part of SQLEP) can be also downloaded from 
-* [[http://sql-processor.org/plugins/org.sqlproc.model-2.7.2.jar]]
-* [[http://sql-processor.org/plugins/org.sqlproc.model.ui-2.7.2.jar]]
+* [[http://sql-processor.eu/plugins/org.sqlproc.model-2.7.2.jar]]
+* [[http://sql-processor.eu/plugins/org.sqlproc.model.ui-2.7.2.jar]]
 
-The standalone SQLMOP can be downloaded from [[http://sql-processor.org/sqlmodel.jar]]
+The standalone SQLMOP can be downloaded from [[http://sql-processor.eu/sqlmodel.jar]]
 
 ###More resources
-* The primary SQL Processor site can be found at [[http://sql-processor.org/]]
+* The primary SQL Processor site can be found at [[http://sql-processor.eu/]]
 * All the Tutorials and the Reference Guide can be found at [Tutorials](https://github.com/hudec/sql-processor/wiki/Tutorials)
