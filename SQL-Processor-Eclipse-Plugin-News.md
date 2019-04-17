@@ -4,8 +4,8 @@
 
 Standalone SQLMEP/SQLMOP
 
-* http://sql-processor.org/sqlmeta.jar
-* http://sql-processor.org/sqlmodel.jar
+* http://sql-processor.eu/sqlmeta.jar
+* http://sql-processor.eu/sqlmodel.jar
 
 Resolved issues
 
@@ -16,8 +16,8 @@ Resolved issues
 
 Standalone SQLMEP/SQLMOP
 
-* http://sql-processor.org/sqlmeta.jar
-* http://sql-processor.org/sqlmodel.jar
+* http://sql-processor.eu/sqlmeta.jar
+* http://sql-processor.eu/sqlmodel.jar
 
 Resolved issues
 
@@ -29,15 +29,15 @@ Based on Xtext SDK 2.10 and Neon. Build system is again based on Maven and Tycho
 
 Standalone SQLMEP/SQLMOP
 
-* http://sql-processor.org/sqlmeta.jar
-* http://sql-processor.org/sqlmodel.jar
+* http://sql-processor.eu/sqlmeta.jar
+* http://sql-processor.eu/sqlmodel.jar
 
 SQLMEP/SQLMOP for IDE (dropins)
 
-* http://sql-processor.org/plugins/org.sqlproc.meta-2.7.0.jar
-* http://sql-processor.org/plugins/org.sqlproc.meta.ui-2.7.0.jar
-* http://sql-processor.org/plugins/org.sqlproc.model-2.7.0.jar
-* http://sql-processor.org/plugins/org.sqlproc.model.ui-2.7.0.jar
+* http://sql-processor.eu/plugins/org.sqlproc.meta-2.7.0.jar
+* http://sql-processor.eu/plugins/org.sqlproc.meta.ui-2.7.0.jar
+* http://sql-processor.eu/plugins/org.sqlproc.model-2.7.0.jar
+* http://sql-processor.eu/plugins/org.sqlproc.model.ui-2.7.0.jar
 
 As a default the java.time.* attributes are generated instead of java.sql.* ones.
 **All setters _setXYZ have been replaced with withXYZ ones.**
@@ -48,15 +48,15 @@ Based on Xtext SDK 2.10 and Neon. Build system is again based on Maven and Tycho
 
 Standalone SQLMEP/SQLMOP
 
-* http://sql-processor.org/sqlmeta.jar
-* http://sql-processor.org/sqlmodel.jar
+* http://sql-processor.eu/sqlmeta.jar
+* http://sql-processor.eu/sqlmodel.jar
 
 SQLMEP/SQLMOP for IDE (dropins)
 
-* http://sql-processor.org/plugins/org.sqlproc.meta_2.6.0.jar
-* http://sql-processor.org/plugins/org.sqlproc.meta.ui_2.6.0.jar
-* http://sql-processor.org/plugins/org.sqlproc.model_2.6.0.jar
-* http://sql-processor.org/plugins/org.sqlproc.model.ui_2.6.0.jar
+* http://sql-processor.eu/plugins/org.sqlproc.meta_2.6.0.jar
+* http://sql-processor.eu/plugins/org.sqlproc.meta.ui_2.6.0.jar
+* http://sql-processor.eu/plugins/org.sqlproc.model_2.6.0.jar
+* http://sql-processor.eu/plugins/org.sqlproc.model.ui_2.6.0.jar
 
 **The next control directives have been changed: `pojo` to `is-pojo`, `table` to `is-table`, `procedure` to `is-procedure`, `function` to `is-function`.**
 
@@ -66,15 +66,15 @@ Based on Xtext SDK 2.10 SNAP and upcoming Neon. Build system is again based on M
 
 Standalone SQLMEP/SQLMOP
 
-* http://sql-processor.org/sqlmeta.jar
-* http://sql-processor.org/sqlmodel.jar
+* http://sql-processor.eu/sqlmeta.jar
+* http://sql-processor.eu/sqlmodel.jar
 
 SQLMEP/SQLMOP for IDE (dropins)
 
-* http://sql-processor.org/plugins/org.sqlproc.meta-2.6.0-SNAPSHOT.jar
-* http://sql-processor.org/plugins/org.sqlproc.meta.ui-2.6.0-SNAPSHOT.jar
-* http://sql-processor.org/plugins/org.sqlproc.model-2.6.0-SNAPSHOT.jar
-* http://sql-processor.org/plugins/org.sqlproc.model.ui-2.6.0-SNAPSHOT.jar
+* http://sql-processor.eu/plugins/org.sqlproc.meta-2.6.0-SNAPSHOT.jar
+* http://sql-processor.eu/plugins/org.sqlproc.meta.ui-2.6.0-SNAPSHOT.jar
+* http://sql-processor.eu/plugins/org.sqlproc.model-2.6.0-SNAPSHOT.jar
+* http://sql-processor.eu/plugins/org.sqlproc.model.ui-2.6.0-SNAPSHOT.jar
 
 ### February 20th, 2016 - Version 2.5.1 SNAP
 
@@ -131,8 +131,8 @@ The new experimental SQLEP 2.0.0 is ready and released. In this version the Xten
 
 The SQLEP can be downloaded from P2 repository or directly from
 
-* [[http://sql-processor.org/plugins/org.sqlproc.dsl-2.0.0.jar]]
-* [[http://sql-processor.org/plugins/org.sqlproc.dsl.ui-2.0.0.jar]]
+* [[http://sql-processor.eu/plugins/org.sqlproc.dsl-2.0.0.jar]]
+* [[http://sql-processor.eu/plugins/org.sqlproc.dsl.ui-2.0.0.jar]]
 
 ### January 15th, 2015 - Version 1.9.4
 
@@ -140,8 +140,8 @@ The new SQLEP 1.9.4 is ready and released. In this version there's a new control
 
 The SQLEP can be downloaded from P2 repository or directly from
 
-* [[http://sql-processor.org/plugins/org.sqlproc.dsl-1.9.4.jar]]
-* [[http://sql-processor.org/plugins/org.sqlproc.dsl.ui-1.9.4.jar]]
+* [[http://sql-processor.eu/plugins/org.sqlproc.dsl-1.9.4.jar]]
+* [[http://sql-processor.eu/plugins/org.sqlproc.dsl.ui-1.9.4.jar]]
 
 ### September 14th, 2014 - Version 1.9.3
 
@@ -154,12 +154,12 @@ The SQLEP 1.9.2 is ready and released. In this release the build system is dual,
 * [Tycho](http://www.eclipse.org/tycho/)
 
 **The completely new feature is the standalone SQLEP**. It it devoted to developers, which don't use STS.
-It can be downloaded from [[http://sql-processor.org/sqlep.jar]]. More info can be found at [SQLEP Standalone generator](https://github.com/hudec/sql-processor/wiki/SQLEP-standalone-generator).
+It can be downloaded from [[http://sql-processor.eu/sqlep.jar]]. More info can be found at [SQLEP Standalone generator](https://github.com/hudec/sql-processor/wiki/SQLEP-standalone-generator).
 
 The SQLEP can be downloaded from P2 repository or directly from
 
-* [[http://sql-processor.org/plugins/org.sqlproc.dsl-1.9.2.jar]]
-* [[http://sql-processor.org/plugins/org.sqlproc.dsl.ui-1.9.2.jar]]
+* [[http://sql-processor.eu/plugins/org.sqlproc.dsl-1.9.2.jar]]
+* [[http://sql-processor.eu/plugins/org.sqlproc.dsl.ui-1.9.2.jar]]
 
 
 ### August 11th, 2014 - Version 1.9.1
@@ -168,8 +168,8 @@ Due to the bug in the STS 3.5.1 regarding Maven projects the STS 1.9.0 won't be 
 
 The SQLEP can be downloaded from P2 repository or directly from
 
-* [[http://sql-processor.org/plugins/org.sqlproc.dsl-1.9.1.jar]]
-* [[http://sql-processor.org/plugins/org.sqlproc.dsl.ui-1.9.1.jar]]
+* [[http://sql-processor.eu/plugins/org.sqlproc.dsl-1.9.1.jar]]
+* [[http://sql-processor.eu/plugins/org.sqlproc.dsl.ui-1.9.1.jar]]
 
 ### June 6th, 2014 - Version 1.9.0 Snapshot
 
@@ -177,8 +177,8 @@ The new experimental SQLEP 1.9.0 is ready and released. This version is the firs
 
 The SQLEP can be downloaded from P2 repository or directly from
 
-* [[http://sql-processor.org/plugins/org.sqlproc.dsl-1.9.0-SNAPSHOT.jar]]
-* [[http://sql-processor.org/plugins/org.sqlproc.dsl.ui-1.9.0-SNAPSHOT.jar]]
+* [[http://sql-processor.eu/plugins/org.sqlproc.dsl-1.9.0-SNAPSHOT.jar]]
+* [[http://sql-processor.eu/plugins/org.sqlproc.dsl.ui-1.9.0-SNAPSHOT.jar]]
 
 ### May 30th, 2014 - Version 1.8.1
 
@@ -186,8 +186,8 @@ The SQLEP 1.8.1 is ready and released. Some bugs fixes are provided. For more in
 
 The SQLEP can be downloaded from P2 repository or directly from
 
-* [[http://sql-processor.org/plugins/org.sqlproc.dsl-1.8.1.jar]]
-* [[http://sql-processor.org/plugins/org.sqlproc.dsl.ui-1.8.1.jar]]
+* [[http://sql-processor.eu/plugins/org.sqlproc.dsl-1.8.1.jar]]
+* [[http://sql-processor.eu/plugins/org.sqlproc.dsl.ui-1.8.1.jar]]
 
 
 ### May 20th, 2014 - Version 1.8.0
@@ -200,8 +200,8 @@ More info can be found in the [SQLP 2.3.0 and SQLEP 1.8.0 Tutorial](https://gith
 
 As obvious SQLEP can be taken from M2 repository or it can be downloaded directly from
 
-* [[http://sql-processor.org/plugins/org.sqlproc.dsl-1.8.0.jar]]
-* [[http://sql-processor.org/plugins/org.sqlproc.dsl.ui-1.8.0.jar]]
+* [[http://sql-processor.eu/plugins/org.sqlproc.dsl-1.8.0.jar]]
+* [[http://sql-processor.eu/plugins/org.sqlproc.dsl.ui-1.8.0.jar]]
 
 ### May 10th, 2014 - Version 1.8.0 Snapshot updated
 
@@ -219,8 +219,8 @@ The SQLEP 1.8.0 Snapshot is ready and released. **For this release the new STS 3
 
  The SQLEP can be downloaded directly from
 
-* [[http://sql-processor.org/plugins/org.sqlproc.dsl-1.8.0-SNAPSHOT.jar]]
-* [[http://sql-processor.org/plugins/org.sqlproc.dsl.ui-1.8.0-SNAPSHOT.jar]]
+* [[http://sql-processor.eu/plugins/org.sqlproc.dsl-1.8.0-SNAPSHOT.jar]]
+* [[http://sql-processor.eu/plugins/org.sqlproc.dsl.ui-1.8.0-SNAPSHOT.jar]]
 
 ### April 19th, 2014 - Version 1.7.9
 
@@ -228,8 +228,8 @@ The SQLEP 1.7.9 is ready and released. Some bugs fixes are provided. For more in
 
  The SQLEP can be downloaded directly from
 
-* [[http://sql-processor.org/plugins/org.sqlproc.dsl-1.7.9.jar]]
-* [[http://sql-processor.org/plugins/org.sqlproc.dsl.ui-1.7.9.jar]]
+* [[http://sql-processor.eu/plugins/org.sqlproc.dsl-1.7.9.jar]]
+* [[http://sql-processor.eu/plugins/org.sqlproc.dsl.ui-1.7.9.jar]]
 
 ### January 15th, 2014 - Version 1.7.9 Snapshot
 
@@ -237,8 +237,8 @@ The SQLEP 1.7.9 Snapshot is ready and released. Some bugs fixes are provided.
 
  The SQLEP can be downloaded directly from
 
-* [[http://sql-processor.org/plugins/org.sqlproc.dsl-1.7.9-SNAPSHOT.jar]]
-* [[http://sql-processor.org/plugins/org.sqlproc.dsl.ui-1.7.9-SNAPSHOT.jar]]
+* [[http://sql-processor.eu/plugins/org.sqlproc.dsl-1.7.9-SNAPSHOT.jar]]
+* [[http://sql-processor.eu/plugins/org.sqlproc.dsl.ui-1.7.9-SNAPSHOT.jar]]
 
 ### December 27th, 2013
 The tutorial [SQLP 2.2.6 and SQLEP 1.7.8 Tutorial](https://github.com/hudec/sql-processor/wiki/SQLP-2.2.6-and-SQLEP-1.7.8-Tutorial) is ready.
@@ -249,8 +249,8 @@ The SQLEP 1.7.8 is ready and released. Some bugs fixes are provided.  More detai
 
  The SQLEP can be downloaded directly from
 
-* [[http://sql-processor.org/plugins/org.sqlproc.dsl-1.7.8.jar]]
-* [[http://sql-processor.org/plugins/org.sqlproc.dsl.ui-1.7.8.jar]]
+* [[http://sql-processor.eu/plugins/org.sqlproc.dsl-1.7.8.jar]]
+* [[http://sql-processor.eu/plugins/org.sqlproc.dsl.ui-1.7.8.jar]]
 
 
 ### November 30th, 2013 - Version 1.7.7
@@ -259,8 +259,8 @@ The SQLEP 1.7.7 is ready and released. Some bugs fixes are provided.  More detai
 
  The SQLEP can be downloaded directly from
 
-* [[http://sql-processor.org/plugins/org.sqlproc.dsl-1.7.7.jar]]
-* [[http://sql-processor.org/plugins/org.sqlproc.dsl.ui-1.7.7.jar]]
+* [[http://sql-processor.eu/plugins/org.sqlproc.dsl-1.7.7.jar]]
+* [[http://sql-processor.eu/plugins/org.sqlproc.dsl.ui-1.7.7.jar]]
 
 ### November 12th, 2013 - Version 1.7.6
 
@@ -268,8 +268,8 @@ The SQLEP 1.7.6 is ready and released. Some bugs fixes are provided.  More detai
 
  The SQLEP can be downloaded directly from
 
-* [[http://sql-processor.org/plugins/org.sqlproc.dsl-1.7.6.jar]]
-* [[http://sql-processor.org/plugins/org.sqlproc.dsl.ui-1.7.6.jar]]
+* [[http://sql-processor.eu/plugins/org.sqlproc.dsl-1.7.6.jar]]
+* [[http://sql-processor.eu/plugins/org.sqlproc.dsl.ui-1.7.6.jar]]
 
 ### November 3rd, 2013 - Version 1.7.5
 
@@ -277,8 +277,8 @@ The SQLEP 1.7.5 is ready and released. More details can be found in the upcoming
 
  The SQLEP can be downloaded directly from
 
-* [[http://sql-processor.org/plugins/org.sqlproc.dsl-1.7.5.jar]]
-* [[http://sql-processor.org/plugins/org.sqlproc.dsl.ui-1.7.5.jar]]
+* [[http://sql-processor.eu/plugins/org.sqlproc.dsl-1.7.5.jar]]
+* [[http://sql-processor.eu/plugins/org.sqlproc.dsl.ui-1.7.5.jar]]
 
 ### October 20th, 2013 - Version 1.7.4
 
@@ -286,8 +286,8 @@ The SQLEP 1.7.4 is ready and released. Some bugs fixes related to the Informix d
 
  The SQLEP can be downloaded directly from
 
-* [[http://sql-processor.org/plugins/org.sqlproc.dsl-1.7.4.jar]]
-* [[http://sql-processor.org/plugins/org.sqlproc.dsl.ui-1.7.4.jar]]
+* [[http://sql-processor.eu/plugins/org.sqlproc.dsl-1.7.4.jar]]
+* [[http://sql-processor.eu/plugins/org.sqlproc.dsl.ui-1.7.4.jar]]
 
 ### August 25th, 2013
 
@@ -299,8 +299,8 @@ The SQLEP version 1.7.3 is ready and released. More details can be found in the 
 
  The SQLEP can be downloaded directly from
 
-* [[http://sql-processor.org/plugins/org.sqlproc.dsl-1.7.3.jar]]
-* [[http://sql-processor.org/plugins/org.sqlproc.dsl.ui-1.7.3.jar]]
+* [[http://sql-processor.eu/plugins/org.sqlproc.dsl-1.7.3.jar]]
+* [[http://sql-processor.eu/plugins/org.sqlproc.dsl.ui-1.7.3.jar]]
 
 or from P2 repository.
 
@@ -312,8 +312,8 @@ The SQLEP version 1.7.2 is ready and released. In this release just a couple of 
 
 The SQLEP 1.7.2 snapshot is ready. The SQLEP can be downloaded directly from
 
-* [[http://sql-processor.org/plugins/org.sqlproc.dsl-1.7.2-SNAPSHOT.jar]]
-* [[http://sql-processor.org/plugins/org.sqlproc.dsl.ui-1.7.2-SNAPSHOT.jar]]
+* [[http://sql-processor.eu/plugins/org.sqlproc.dsl-1.7.2-SNAPSHOT.jar]]
+* [[http://sql-processor.eu/plugins/org.sqlproc.dsl.ui-1.7.2-SNAPSHOT.jar]]
 
 ### June 24th, 2013 - Version 1.7.1
 
@@ -323,8 +323,8 @@ The SQLEP version 1.7.1 is ready and released. More details can be found in the 
 
 The SQLEP 1.7.1 snapshot is ready. The SQLEP can be downloaded directly from
 
-* [[http://sql-processor.org/plugins/org.sqlproc.dsl-1.7.1-SNAPSHOT.jar]]
-* [[http://sql-processor.org/plugins/org.sqlproc.dsl.ui-1.7.1-SNAPSHOT.jar]]
+* [[http://sql-processor.eu/plugins/org.sqlproc.dsl-1.7.1-SNAPSHOT.jar]]
+* [[http://sql-processor.eu/plugins/org.sqlproc.dsl.ui-1.7.1-SNAPSHOT.jar]]
 
 More details can be found in the upcoming [SQLP 2.2.2 and SQLEP 1.7.1 Tutorial](https://github.com/hudec/sql-processor/wiki/SQLP-2.2.2-and-SQLEP-1.7.1-Tutorial).
 

@@ -16,14 +16,14 @@ The **SQL Processor Eclipse Plugin (SQLEP)** enables smart edition of the SQL Pr
 
 ###Available resources
 The SQL Processor Eclipse Plugin is available from the next P2 repos:
-* [[http://sql-processor.org/plugins/milestones/]]
-* [[http://sql-processor.org/plugins/releases/]]
+* [[http://sql-processor.eu/plugins/milestones/]]
+* [[http://sql-processor.eu/plugins/releases/]]
 
 The latest version of the SQLEP can be also downloaded from 
-* [[http://sql-processor.org/plugins/org.sqlproc.dsl-1.9.4.jar]]
-* [[http://sql-processor.org/plugins/org.sqlproc.dsl.ui-1.9.4.jar]]
+* [[http://sql-processor.eu/plugins/org.sqlproc.dsl-1.9.4.jar]]
+* [[http://sql-processor.eu/plugins/org.sqlproc.dsl.ui-1.9.4.jar]]
 
-The standalone SQLEP can be downloaded from [[http://sql-processor.org/sqlep.jar]]
+The standalone SQLEP can be downloaded from [[http://sql-processor.eu/sqlep.jar]]
 
 ## SQLMOP, SQLMEP - new generation of SQLEP
 The SQLEP has been split into 2 specialized plugins
@@ -32,18 +32,18 @@ The SQLEP has been split into 2 specialized plugins
 
 ###Available resources
 The SQL Processor Model Plugin is available from the next P2 repos:
-* [[http://sql-processor.org/plugins/model-milestones/]]
-* [[http://sql-processor.org/plugins/model-releases/]]
+* [[http://sql-processor.eu/plugins/model-milestones/]]
+* [[http://sql-processor.eu/plugins/model-releases/]]
 
-The standalone SQLMOP can be downloaded from [[http://sql-processor.org/sqlmodel.jar]]
+The standalone SQLMOP can be downloaded from [[http://sql-processor.eu/sqlmodel.jar]]
 
 The SQL Processor META Plugin is available from the next P2 repos:
-* [[http://sql-processor.org/plugins/meta-milestones/]]
-* [[http://sql-processor.org/plugins/meta-releases/]]
+* [[http://sql-processor.eu/plugins/meta-milestones/]]
+* [[http://sql-processor.eu/plugins/meta-releases/]]
 
-The standalone SQLMEP can be downloaded from [[http://sql-processor.org/sqlmeta.jar]]
+The standalone SQLMEP can be downloaded from [[http://sql-processor.eu/sqlmeta.jar]]
 
 ###More resources
-* The primary SQL Processor site can be found at [[http://sql-processor.org/]]
+* The primary SQL Processor site can be found at [[http://sql-processor.eu/]]
 * All the Tutorials and the Reference Guide can be found at [Tutorials](https://github.com/hudec/sql-processor/wiki/Tutorials)
 * Continuous integration at [[https://buildhive.cloudbees.com/job/hudec/job/sql-processor-eclipse/]]
