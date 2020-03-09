@@ -1,5 +1,10 @@
 ## News
 
+### March 9th, 2020 - Version 3.0.0
+
+* JDK 11
+* the latest JDBC drivers
+
 ### April 29th, 2018 - Version 2.7.2
 
 Standalone SQLMEP/SQLMOP
