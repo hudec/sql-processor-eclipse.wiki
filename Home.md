@@ -18,7 +18,7 @@ The **SQLEP** has been split into 2 specialized plugins
 
 **This site is primarily dedicated to the SQLEP. The SQLP can found at [[https://github.com/hudec/sql-processor/wiki]].**
 
-###Available resources - this is the last SQLEP release
+### Available resources - this is the last SQLEP release
 The SQL Processor Eclipse Plugin is available from the next P2 repos:
 * [[http://sql-processor.eu/plugins/milestones/]]
 * [[http://sql-processor.eu/plugins/releases/]]
@@ -35,6 +35,6 @@ The latest version of the SQLMOP (part of SQLEP) can be also downloaded from
 
 The standalone SQLMOP can be downloaded from [[http://sql-processor.eu/sqlmodel.jar]]
 
-###More resources
+### More resources
 * The primary SQL Processor site can be found at [[http://sql-processor.eu/]]
 * All the Tutorials and the Reference Guide can be found at [Tutorials](https://github.com/hudec/sql-processor/wiki/Tutorials)
